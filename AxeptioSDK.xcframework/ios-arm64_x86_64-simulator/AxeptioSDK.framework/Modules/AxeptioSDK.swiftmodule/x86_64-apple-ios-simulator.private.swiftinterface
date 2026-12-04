@@ -30,6 +30,7 @@ import UserNotifications
 import _Concurrency
 import _StringProcessing
 import _SwiftConcurrencyShims
+import os
 @_hasMissingDesignatedInitializers @_Concurrency.MainActor final public class Axeptio {
   @_Concurrency.MainActor public static let shared: AxeptioSDK.Axeptio
   @_Concurrency.MainActor final public var isInitialized: Swift.Bool {
@@ -71,6 +72,7 @@ import _SwiftConcurrencyShims
   @_Concurrency.MainActor final public var onConsentsUpdated: (() -> Swift.Void)?
   @_Concurrency.MainActor final public var onError: ((AxeptioSDK.AxeptioError) -> Swift.Void)?
   @_Concurrency.MainActor final public var onGoogleConsentModeUpdate: ((AxeptioSDK.GoogleConsentV2) -> Swift.Void)?
+  @_Concurrency.MainActor final public var onGppConsent: ((AxeptioSDK.GppConsentEvent) -> Swift.Void)?
   @_Concurrency.MainActor public init()
   @objc deinit
 }
@@ -147,6 +149,7 @@ public enum RootEntryPointType : Swift.String, Swift.Identifiable {
   case all
   case cookieAndAttOnly
   case permissionsOnly
+  case cookieOnly
   public var id: Swift.String {
     get
   }
@@ -174,6 +177,45 @@ public enum AxeptioError : Swift.Error, Swift.Sendable, Swift.Equatable {
 }
 extension AxeptioSDK.AxeptioError : Foundation.LocalizedError {
   public var errorDescription: Swift.String? {
+    get
+  }
+}
+public struct GppConsentEvent : Swift.Hashable, Swift.Sendable {
+  public enum EventType : Swift.Hashable, Swift.Sendable {
+    case given
+    case refused
+    case updated
+    public static func == (a: AxeptioSDK.GppConsentEvent.EventType, b: AxeptioSDK.GppConsentEvent.EventType) -> Swift.Bool
+    public func hash(into hasher: inout Swift.Hasher)
+    public var hashValue: Swift.Int {
+      get
+    }
+  }
+  public enum MspaMode : Swift.Hashable, Swift.Sendable {
+    case optOut
+    case serviceProvider
+    public static func == (a: AxeptioSDK.GppConsentEvent.MspaMode, b: AxeptioSDK.GppConsentEvent.MspaMode) -> Swift.Bool
+    public func hash(into hasher: inout Swift.Hasher)
+    public var hashValue: Swift.Int {
+      get
+    }
+  }
+  public enum ConsentType : Swift.Hashable, Swift.Sendable {
+    case optIn
+    case optOut
+    public static func == (a: AxeptioSDK.GppConsentEvent.ConsentType, b: AxeptioSDK.GppConsentEvent.ConsentType) -> Swift.Bool
+    public func hash(into hasher: inout Swift.Hasher)
+    public var hashValue: Swift.Int {
+      get
+    }
+  }
+  public let type: AxeptioSDK.GppConsentEvent.EventType
+  public let gppString: Swift.String
+  public let mspaMode: AxeptioSDK.GppConsentEvent.MspaMode
+  public let consentType: AxeptioSDK.GppConsentEvent.ConsentType
+  public static func == (a: AxeptioSDK.GppConsentEvent, b: AxeptioSDK.GppConsentEvent) -> Swift.Bool
+  public func hash(into hasher: inout Swift.Hasher)
+  public var hashValue: Swift.Int {
     get
   }
 }
@@ -272,6 +314,7 @@ public enum SDKEnvironment : Swift.String, Swift.Sendable, Swift.Identifiable, S
   }
   public typealias Body = @_opaqueReturnTypeOf("$s10AxeptioSDK8RootViewV4bodyQrvp", 0) __
 }
+
 
 
 

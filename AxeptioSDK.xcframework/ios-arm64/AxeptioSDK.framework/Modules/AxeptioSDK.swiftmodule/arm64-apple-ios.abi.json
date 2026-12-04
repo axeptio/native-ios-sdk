@@ -1531,6 +1531,164 @@
             ]
           },
           {
+            "kind": "Var",
+            "name": "onGppConsent",
+            "printedName": "onGppConsent",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Optional",
+                "printedName": "((AxeptioSDK.GppConsentEvent) -> ())?",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(AxeptioSDK.GppConsentEvent) -> ()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Void",
+                        "printedName": "()"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "GppConsentEvent",
+                        "printedName": "AxeptioSDK.GppConsentEvent",
+                        "usr": "s:10AxeptioSDK15GppConsentEventV"
+                      }
+                    ]
+                  }
+                ],
+                "usr": "s:Sq"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10AxeptioSDK0A13EventListenerC12onGppConsentyAA0fgC0VcSgvp",
+            "mangledName": "$s10AxeptioSDK0A13EventListenerC12onGppConsentyAA0fgC0VcSgvp",
+            "moduleName": "AxeptioSDK",
+            "declAttributes": [
+              "HasInitialValue",
+              "Final",
+              "Custom",
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "((AxeptioSDK.GppConsentEvent) -> ())?",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "(AxeptioSDK.GppConsentEvent) -> ()",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Void",
+                            "printedName": "()"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "GppConsentEvent",
+                            "printedName": "AxeptioSDK.GppConsentEvent",
+                            "usr": "s:10AxeptioSDK15GppConsentEventV"
+                          }
+                        ]
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10AxeptioSDK0A13EventListenerC12onGppConsentyAA0fgC0VcSgvg",
+                "mangledName": "$s10AxeptioSDK0A13EventListenerC12onGppConsentyAA0fgC0VcSgvg",
+                "moduleName": "AxeptioSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "get"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Set",
+                "printedName": "Set()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Optional",
+                    "printedName": "((AxeptioSDK.GppConsentEvent) -> ())?",
+                    "children": [
+                      {
+                        "kind": "TypeFunc",
+                        "name": "Function",
+                        "printedName": "(AxeptioSDK.GppConsentEvent) -> ()",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "Void",
+                            "printedName": "()"
+                          },
+                          {
+                            "kind": "TypeNominal",
+                            "name": "GppConsentEvent",
+                            "printedName": "AxeptioSDK.GppConsentEvent",
+                            "usr": "s:10AxeptioSDK15GppConsentEventV"
+                          }
+                        ]
+                      }
+                    ],
+                    "usr": "s:Sq"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10AxeptioSDK0A13EventListenerC12onGppConsentyAA0fgC0VcSgvs",
+                "mangledName": "$s10AxeptioSDK0A13EventListenerC12onGppConsentyAA0fgC0VcSgvs",
+                "moduleName": "AxeptioSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "set"
+              },
+              {
+                "kind": "Accessor",
+                "name": "Modify",
+                "printedName": "Modify()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10AxeptioSDK0A13EventListenerC12onGppConsentyAA0fgC0VcSgvM",
+                "mangledName": "$s10AxeptioSDK0A13EventListenerC12onGppConsentyAA0fgC0VcSgvM",
+                "moduleName": "AxeptioSDK",
+                "implicit": true,
+                "declAttributes": [
+                  "Final"
+                ],
+                "accessorKind": "_modify"
+              }
+            ]
+          },
+          {
             "kind": "Constructor",
             "name": "init",
             "printedName": "init()",
@@ -3921,6 +4079,43 @@
           },
           {
             "kind": "Var",
+            "name": "cookieOnly",
+            "printedName": "cookieOnly",
+            "children": [
+              {
+                "kind": "TypeFunc",
+                "name": "Function",
+                "printedName": "(AxeptioSDK.RootEntryPointType.Type) -> AxeptioSDK.RootEntryPointType",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "RootEntryPointType",
+                    "printedName": "AxeptioSDK.RootEntryPointType",
+                    "usr": "s:10AxeptioSDK18RootEntryPointTypeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Metatype",
+                    "printedName": "AxeptioSDK.RootEntryPointType.Type",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "RootEntryPointType",
+                        "printedName": "AxeptioSDK.RootEntryPointType",
+                        "usr": "s:10AxeptioSDK18RootEntryPointTypeO"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ],
+            "declKind": "EnumElement",
+            "usr": "s:10AxeptioSDK18RootEntryPointTypeO10cookieOnlyyA2CmF",
+            "mangledName": "$s10AxeptioSDK18RootEntryPointTypeO10cookieOnlyyA2CmF",
+            "moduleName": "AxeptioSDK"
+          },
+          {
+            "kind": "Var",
             "name": "id",
             "printedName": "id",
             "children": [
@@ -4114,6 +4309,16 @@
             "usr": "s:s12IdentifiableP",
             "mangledName": "$ss12IdentifiableP"
           }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "AppTrackingTransparency",
+        "printedName": "AppTrackingTransparency",
+        "declKind": "Import",
+        "moduleName": "AxeptioSDK",
+        "declAttributes": [
+          "RawDocComment"
         ]
       },
       {
@@ -5010,6 +5215,1084 @@
         ]
       },
       {
+        "kind": "TypeDecl",
+        "name": "GppConsentEvent",
+        "printedName": "GppConsentEvent",
+        "children": [
+          {
+            "kind": "TypeDecl",
+            "name": "EventType",
+            "printedName": "EventType",
+            "children": [
+              {
+                "kind": "Var",
+                "name": "given",
+                "printedName": "given",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(AxeptioSDK.GppConsentEvent.EventType.Type) -> AxeptioSDK.GppConsentEvent.EventType",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "EventType",
+                        "printedName": "AxeptioSDK.GppConsentEvent.EventType",
+                        "usr": "s:10AxeptioSDK15GppConsentEventV0E4TypeO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "AxeptioSDK.GppConsentEvent.EventType.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "EventType",
+                            "printedName": "AxeptioSDK.GppConsentEvent.EventType",
+                            "usr": "s:10AxeptioSDK15GppConsentEventV0E4TypeO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:10AxeptioSDK15GppConsentEventV0E4TypeO5givenyA2EmF",
+                "mangledName": "$s10AxeptioSDK15GppConsentEventV0E4TypeO5givenyA2EmF",
+                "moduleName": "AxeptioSDK",
+                "declAttributes": [
+                  "RawDocComment"
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "refused",
+                "printedName": "refused",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(AxeptioSDK.GppConsentEvent.EventType.Type) -> AxeptioSDK.GppConsentEvent.EventType",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "EventType",
+                        "printedName": "AxeptioSDK.GppConsentEvent.EventType",
+                        "usr": "s:10AxeptioSDK15GppConsentEventV0E4TypeO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "AxeptioSDK.GppConsentEvent.EventType.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "EventType",
+                            "printedName": "AxeptioSDK.GppConsentEvent.EventType",
+                            "usr": "s:10AxeptioSDK15GppConsentEventV0E4TypeO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:10AxeptioSDK15GppConsentEventV0E4TypeO7refusedyA2EmF",
+                "mangledName": "$s10AxeptioSDK15GppConsentEventV0E4TypeO7refusedyA2EmF",
+                "moduleName": "AxeptioSDK",
+                "declAttributes": [
+                  "RawDocComment"
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "updated",
+                "printedName": "updated",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(AxeptioSDK.GppConsentEvent.EventType.Type) -> AxeptioSDK.GppConsentEvent.EventType",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "EventType",
+                        "printedName": "AxeptioSDK.GppConsentEvent.EventType",
+                        "usr": "s:10AxeptioSDK15GppConsentEventV0E4TypeO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "AxeptioSDK.GppConsentEvent.EventType.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "EventType",
+                            "printedName": "AxeptioSDK.GppConsentEvent.EventType",
+                            "usr": "s:10AxeptioSDK15GppConsentEventV0E4TypeO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:10AxeptioSDK15GppConsentEventV0E4TypeO7updatedyA2EmF",
+                "mangledName": "$s10AxeptioSDK15GppConsentEventV0E4TypeO7updatedyA2EmF",
+                "moduleName": "AxeptioSDK",
+                "declAttributes": [
+                  "RawDocComment"
+                ]
+              },
+              {
+                "kind": "Function",
+                "name": "==",
+                "printedName": "==(_:_:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "EventType",
+                    "printedName": "AxeptioSDK.GppConsentEvent.EventType",
+                    "usr": "s:10AxeptioSDK15GppConsentEventV0E4TypeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "EventType",
+                    "printedName": "AxeptioSDK.GppConsentEvent.EventType",
+                    "usr": "s:10AxeptioSDK15GppConsentEventV0E4TypeO"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:10AxeptioSDK15GppConsentEventV0E4TypeO2eeoiySbAE_AEtFZ",
+                "mangledName": "$s10AxeptioSDK15GppConsentEventV0E4TypeO2eeoiySbAE_AEtFZ",
+                "moduleName": "AxeptioSDK",
+                "static": true,
+                "implicit": true,
+                "funcSelfKind": "NonMutating"
+              },
+              {
+                "kind": "Var",
+                "name": "hashValue",
+                "printedName": "hashValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:10AxeptioSDK15GppConsentEventV0E4TypeO9hashValueSivp",
+                "mangledName": "$s10AxeptioSDK15GppConsentEventV0E4TypeO9hashValueSivp",
+                "moduleName": "AxeptioSDK",
+                "implicit": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Int",
+                        "printedName": "Swift.Int",
+                        "usr": "s:Si"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:10AxeptioSDK15GppConsentEventV0E4TypeO9hashValueSivg",
+                    "mangledName": "$s10AxeptioSDK15GppConsentEventV0E4TypeO9hashValueSivg",
+                    "moduleName": "AxeptioSDK",
+                    "implicit": true,
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Function",
+                "name": "hash",
+                "printedName": "hash(into:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Hasher",
+                    "printedName": "Swift.Hasher",
+                    "paramValueOwnership": "InOut",
+                    "usr": "s:s6HasherV"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:10AxeptioSDK15GppConsentEventV0E4TypeO4hash4intoys6HasherVz_tF",
+                "mangledName": "$s10AxeptioSDK15GppConsentEventV0E4TypeO4hash4intoys6HasherVz_tF",
+                "moduleName": "AxeptioSDK",
+                "implicit": true,
+                "funcSelfKind": "NonMutating"
+              }
+            ],
+            "declKind": "Enum",
+            "usr": "s:10AxeptioSDK15GppConsentEventV0E4TypeO",
+            "mangledName": "$s10AxeptioSDK15GppConsentEventV0E4TypeO",
+            "moduleName": "AxeptioSDK",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "conformances": [
+              {
+                "kind": "Conformance",
+                "name": "Copyable",
+                "printedName": "Copyable",
+                "usr": "s:s8CopyableP",
+                "mangledName": "$ss8CopyableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Equatable",
+                "printedName": "Equatable",
+                "usr": "s:SQ",
+                "mangledName": "$sSQ"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Escapable",
+                "printedName": "Escapable",
+                "usr": "s:s9EscapableP",
+                "mangledName": "$ss9EscapableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Hashable",
+                "printedName": "Hashable",
+                "usr": "s:SH",
+                "mangledName": "$sSH"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Sendable",
+                "printedName": "Sendable",
+                "usr": "s:s8SendableP",
+                "mangledName": "$ss8SendableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "SendableMetatype",
+                "printedName": "SendableMetatype",
+                "usr": "s:s16SendableMetatypeP",
+                "mangledName": "$ss16SendableMetatypeP"
+              }
+            ]
+          },
+          {
+            "kind": "TypeDecl",
+            "name": "MspaMode",
+            "printedName": "MspaMode",
+            "children": [
+              {
+                "kind": "Var",
+                "name": "optOut",
+                "printedName": "optOut",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(AxeptioSDK.GppConsentEvent.MspaMode.Type) -> AxeptioSDK.GppConsentEvent.MspaMode",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "MspaMode",
+                        "printedName": "AxeptioSDK.GppConsentEvent.MspaMode",
+                        "usr": "s:10AxeptioSDK15GppConsentEventV8MspaModeO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "AxeptioSDK.GppConsentEvent.MspaMode.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "MspaMode",
+                            "printedName": "AxeptioSDK.GppConsentEvent.MspaMode",
+                            "usr": "s:10AxeptioSDK15GppConsentEventV8MspaModeO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:10AxeptioSDK15GppConsentEventV8MspaModeO6optOutyA2EmF",
+                "mangledName": "$s10AxeptioSDK15GppConsentEventV8MspaModeO6optOutyA2EmF",
+                "moduleName": "AxeptioSDK",
+                "declAttributes": [
+                  "RawDocComment"
+                ]
+              },
+              {
+                "kind": "Var",
+                "name": "serviceProvider",
+                "printedName": "serviceProvider",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(AxeptioSDK.GppConsentEvent.MspaMode.Type) -> AxeptioSDK.GppConsentEvent.MspaMode",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "MspaMode",
+                        "printedName": "AxeptioSDK.GppConsentEvent.MspaMode",
+                        "usr": "s:10AxeptioSDK15GppConsentEventV8MspaModeO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "AxeptioSDK.GppConsentEvent.MspaMode.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "MspaMode",
+                            "printedName": "AxeptioSDK.GppConsentEvent.MspaMode",
+                            "usr": "s:10AxeptioSDK15GppConsentEventV8MspaModeO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:10AxeptioSDK15GppConsentEventV8MspaModeO15serviceProvideryA2EmF",
+                "mangledName": "$s10AxeptioSDK15GppConsentEventV8MspaModeO15serviceProvideryA2EmF",
+                "moduleName": "AxeptioSDK",
+                "declAttributes": [
+                  "RawDocComment"
+                ]
+              },
+              {
+                "kind": "Function",
+                "name": "==",
+                "printedName": "==(_:_:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "MspaMode",
+                    "printedName": "AxeptioSDK.GppConsentEvent.MspaMode",
+                    "usr": "s:10AxeptioSDK15GppConsentEventV8MspaModeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "MspaMode",
+                    "printedName": "AxeptioSDK.GppConsentEvent.MspaMode",
+                    "usr": "s:10AxeptioSDK15GppConsentEventV8MspaModeO"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:10AxeptioSDK15GppConsentEventV8MspaModeO2eeoiySbAE_AEtFZ",
+                "mangledName": "$s10AxeptioSDK15GppConsentEventV8MspaModeO2eeoiySbAE_AEtFZ",
+                "moduleName": "AxeptioSDK",
+                "static": true,
+                "implicit": true,
+                "funcSelfKind": "NonMutating"
+              },
+              {
+                "kind": "Var",
+                "name": "hashValue",
+                "printedName": "hashValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:10AxeptioSDK15GppConsentEventV8MspaModeO9hashValueSivp",
+                "mangledName": "$s10AxeptioSDK15GppConsentEventV8MspaModeO9hashValueSivp",
+                "moduleName": "AxeptioSDK",
+                "implicit": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Int",
+                        "printedName": "Swift.Int",
+                        "usr": "s:Si"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:10AxeptioSDK15GppConsentEventV8MspaModeO9hashValueSivg",
+                    "mangledName": "$s10AxeptioSDK15GppConsentEventV8MspaModeO9hashValueSivg",
+                    "moduleName": "AxeptioSDK",
+                    "implicit": true,
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Function",
+                "name": "hash",
+                "printedName": "hash(into:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Hasher",
+                    "printedName": "Swift.Hasher",
+                    "paramValueOwnership": "InOut",
+                    "usr": "s:s6HasherV"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:10AxeptioSDK15GppConsentEventV8MspaModeO4hash4intoys6HasherVz_tF",
+                "mangledName": "$s10AxeptioSDK15GppConsentEventV8MspaModeO4hash4intoys6HasherVz_tF",
+                "moduleName": "AxeptioSDK",
+                "implicit": true,
+                "funcSelfKind": "NonMutating"
+              }
+            ],
+            "declKind": "Enum",
+            "usr": "s:10AxeptioSDK15GppConsentEventV8MspaModeO",
+            "mangledName": "$s10AxeptioSDK15GppConsentEventV8MspaModeO",
+            "moduleName": "AxeptioSDK",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "conformances": [
+              {
+                "kind": "Conformance",
+                "name": "Copyable",
+                "printedName": "Copyable",
+                "usr": "s:s8CopyableP",
+                "mangledName": "$ss8CopyableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Equatable",
+                "printedName": "Equatable",
+                "usr": "s:SQ",
+                "mangledName": "$sSQ"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Escapable",
+                "printedName": "Escapable",
+                "usr": "s:s9EscapableP",
+                "mangledName": "$ss9EscapableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Hashable",
+                "printedName": "Hashable",
+                "usr": "s:SH",
+                "mangledName": "$sSH"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Sendable",
+                "printedName": "Sendable",
+                "usr": "s:s8SendableP",
+                "mangledName": "$ss8SendableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "SendableMetatype",
+                "printedName": "SendableMetatype",
+                "usr": "s:s16SendableMetatypeP",
+                "mangledName": "$ss16SendableMetatypeP"
+              }
+            ]
+          },
+          {
+            "kind": "TypeDecl",
+            "name": "ConsentType",
+            "printedName": "ConsentType",
+            "children": [
+              {
+                "kind": "Var",
+                "name": "optIn",
+                "printedName": "optIn",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(AxeptioSDK.GppConsentEvent.ConsentType.Type) -> AxeptioSDK.GppConsentEvent.ConsentType",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ConsentType",
+                        "printedName": "AxeptioSDK.GppConsentEvent.ConsentType",
+                        "usr": "s:10AxeptioSDK15GppConsentEventV0D4TypeO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "AxeptioSDK.GppConsentEvent.ConsentType.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "ConsentType",
+                            "printedName": "AxeptioSDK.GppConsentEvent.ConsentType",
+                            "usr": "s:10AxeptioSDK15GppConsentEventV0D4TypeO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:10AxeptioSDK15GppConsentEventV0D4TypeO5optInyA2EmF",
+                "mangledName": "$s10AxeptioSDK15GppConsentEventV0D4TypeO5optInyA2EmF",
+                "moduleName": "AxeptioSDK"
+              },
+              {
+                "kind": "Var",
+                "name": "optOut",
+                "printedName": "optOut",
+                "children": [
+                  {
+                    "kind": "TypeFunc",
+                    "name": "Function",
+                    "printedName": "(AxeptioSDK.GppConsentEvent.ConsentType.Type) -> AxeptioSDK.GppConsentEvent.ConsentType",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "ConsentType",
+                        "printedName": "AxeptioSDK.GppConsentEvent.ConsentType",
+                        "usr": "s:10AxeptioSDK15GppConsentEventV0D4TypeO"
+                      },
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Metatype",
+                        "printedName": "AxeptioSDK.GppConsentEvent.ConsentType.Type",
+                        "children": [
+                          {
+                            "kind": "TypeNominal",
+                            "name": "ConsentType",
+                            "printedName": "AxeptioSDK.GppConsentEvent.ConsentType",
+                            "usr": "s:10AxeptioSDK15GppConsentEventV0D4TypeO"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ],
+                "declKind": "EnumElement",
+                "usr": "s:10AxeptioSDK15GppConsentEventV0D4TypeO6optOutyA2EmF",
+                "mangledName": "$s10AxeptioSDK15GppConsentEventV0D4TypeO6optOutyA2EmF",
+                "moduleName": "AxeptioSDK"
+              },
+              {
+                "kind": "Function",
+                "name": "==",
+                "printedName": "==(_:_:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Bool",
+                    "printedName": "Swift.Bool",
+                    "usr": "s:Sb"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ConsentType",
+                    "printedName": "AxeptioSDK.GppConsentEvent.ConsentType",
+                    "usr": "s:10AxeptioSDK15GppConsentEventV0D4TypeO"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ConsentType",
+                    "printedName": "AxeptioSDK.GppConsentEvent.ConsentType",
+                    "usr": "s:10AxeptioSDK15GppConsentEventV0D4TypeO"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:10AxeptioSDK15GppConsentEventV0D4TypeO2eeoiySbAE_AEtFZ",
+                "mangledName": "$s10AxeptioSDK15GppConsentEventV0D4TypeO2eeoiySbAE_AEtFZ",
+                "moduleName": "AxeptioSDK",
+                "static": true,
+                "implicit": true,
+                "funcSelfKind": "NonMutating"
+              },
+              {
+                "kind": "Var",
+                "name": "hashValue",
+                "printedName": "hashValue",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Var",
+                "usr": "s:10AxeptioSDK15GppConsentEventV0D4TypeO9hashValueSivp",
+                "mangledName": "$s10AxeptioSDK15GppConsentEventV0D4TypeO9hashValueSivp",
+                "moduleName": "AxeptioSDK",
+                "implicit": true,
+                "accessors": [
+                  {
+                    "kind": "Accessor",
+                    "name": "Get",
+                    "printedName": "Get()",
+                    "children": [
+                      {
+                        "kind": "TypeNominal",
+                        "name": "Int",
+                        "printedName": "Swift.Int",
+                        "usr": "s:Si"
+                      }
+                    ],
+                    "declKind": "Accessor",
+                    "usr": "s:10AxeptioSDK15GppConsentEventV0D4TypeO9hashValueSivg",
+                    "mangledName": "$s10AxeptioSDK15GppConsentEventV0D4TypeO9hashValueSivg",
+                    "moduleName": "AxeptioSDK",
+                    "implicit": true,
+                    "accessorKind": "get"
+                  }
+                ]
+              },
+              {
+                "kind": "Function",
+                "name": "hash",
+                "printedName": "hash(into:)",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Void",
+                    "printedName": "()"
+                  },
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Hasher",
+                    "printedName": "Swift.Hasher",
+                    "paramValueOwnership": "InOut",
+                    "usr": "s:s6HasherV"
+                  }
+                ],
+                "declKind": "Func",
+                "usr": "s:10AxeptioSDK15GppConsentEventV0D4TypeO4hash4intoys6HasherVz_tF",
+                "mangledName": "$s10AxeptioSDK15GppConsentEventV0D4TypeO4hash4intoys6HasherVz_tF",
+                "moduleName": "AxeptioSDK",
+                "implicit": true,
+                "funcSelfKind": "NonMutating"
+              }
+            ],
+            "declKind": "Enum",
+            "usr": "s:10AxeptioSDK15GppConsentEventV0D4TypeO",
+            "mangledName": "$s10AxeptioSDK15GppConsentEventV0D4TypeO",
+            "moduleName": "AxeptioSDK",
+            "declAttributes": [
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "conformances": [
+              {
+                "kind": "Conformance",
+                "name": "Copyable",
+                "printedName": "Copyable",
+                "usr": "s:s8CopyableP",
+                "mangledName": "$ss8CopyableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Equatable",
+                "printedName": "Equatable",
+                "usr": "s:SQ",
+                "mangledName": "$sSQ"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Escapable",
+                "printedName": "Escapable",
+                "usr": "s:s9EscapableP",
+                "mangledName": "$ss9EscapableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Hashable",
+                "printedName": "Hashable",
+                "usr": "s:SH",
+                "mangledName": "$sSH"
+              },
+              {
+                "kind": "Conformance",
+                "name": "Sendable",
+                "printedName": "Sendable",
+                "usr": "s:s8SendableP",
+                "mangledName": "$ss8SendableP"
+              },
+              {
+                "kind": "Conformance",
+                "name": "SendableMetatype",
+                "printedName": "SendableMetatype",
+                "usr": "s:s16SendableMetatypeP",
+                "mangledName": "$ss16SendableMetatypeP"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "type",
+            "printedName": "type",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "EventType",
+                "printedName": "AxeptioSDK.GppConsentEvent.EventType",
+                "usr": "s:10AxeptioSDK15GppConsentEventV0E4TypeO"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10AxeptioSDK15GppConsentEventV4typeAC0E4TypeOvp",
+            "mangledName": "$s10AxeptioSDK15GppConsentEventV4typeAC0E4TypeOvp",
+            "moduleName": "AxeptioSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "EventType",
+                    "printedName": "AxeptioSDK.GppConsentEvent.EventType",
+                    "usr": "s:10AxeptioSDK15GppConsentEventV0E4TypeO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10AxeptioSDK15GppConsentEventV4typeAC0E4TypeOvg",
+                "mangledName": "$s10AxeptioSDK15GppConsentEventV4typeAC0E4TypeOvg",
+                "moduleName": "AxeptioSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "gppString",
+            "printedName": "gppString",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "String",
+                "printedName": "Swift.String",
+                "usr": "s:SS"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10AxeptioSDK15GppConsentEventV9gppStringSSvp",
+            "mangledName": "$s10AxeptioSDK15GppConsentEventV9gppStringSSvp",
+            "moduleName": "AxeptioSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl",
+              "RawDocComment"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "String",
+                    "printedName": "Swift.String",
+                    "usr": "s:SS"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10AxeptioSDK15GppConsentEventV9gppStringSSvg",
+                "mangledName": "$s10AxeptioSDK15GppConsentEventV9gppStringSSvg",
+                "moduleName": "AxeptioSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "mspaMode",
+            "printedName": "mspaMode",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "MspaMode",
+                "printedName": "AxeptioSDK.GppConsentEvent.MspaMode",
+                "usr": "s:10AxeptioSDK15GppConsentEventV8MspaModeO"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10AxeptioSDK15GppConsentEventV8mspaModeAC04MspaG0Ovp",
+            "mangledName": "$s10AxeptioSDK15GppConsentEventV8mspaModeAC04MspaG0Ovp",
+            "moduleName": "AxeptioSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "MspaMode",
+                    "printedName": "AxeptioSDK.GppConsentEvent.MspaMode",
+                    "usr": "s:10AxeptioSDK15GppConsentEventV8MspaModeO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10AxeptioSDK15GppConsentEventV8mspaModeAC04MspaG0Ovg",
+                "mangledName": "$s10AxeptioSDK15GppConsentEventV8mspaModeAC04MspaG0Ovg",
+                "moduleName": "AxeptioSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "consentType",
+            "printedName": "consentType",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "ConsentType",
+                "printedName": "AxeptioSDK.GppConsentEvent.ConsentType",
+                "usr": "s:10AxeptioSDK15GppConsentEventV0D4TypeO"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10AxeptioSDK15GppConsentEventV11consentTypeAC0dG0Ovp",
+            "mangledName": "$s10AxeptioSDK15GppConsentEventV11consentTypeAC0dG0Ovp",
+            "moduleName": "AxeptioSDK",
+            "declAttributes": [
+              "HasStorage",
+              "AccessControl"
+            ],
+            "isLet": true,
+            "hasStorage": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "ConsentType",
+                    "printedName": "AxeptioSDK.GppConsentEvent.ConsentType",
+                    "usr": "s:10AxeptioSDK15GppConsentEventV0D4TypeO"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10AxeptioSDK15GppConsentEventV11consentTypeAC0dG0Ovg",
+                "mangledName": "$s10AxeptioSDK15GppConsentEventV11consentTypeAC0dG0Ovg",
+                "moduleName": "AxeptioSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Var",
+            "name": "hashValue",
+            "printedName": "hashValue",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Int",
+                "printedName": "Swift.Int",
+                "usr": "s:Si"
+              }
+            ],
+            "declKind": "Var",
+            "usr": "s:10AxeptioSDK15GppConsentEventV9hashValueSivp",
+            "mangledName": "$s10AxeptioSDK15GppConsentEventV9hashValueSivp",
+            "moduleName": "AxeptioSDK",
+            "implicit": true,
+            "accessors": [
+              {
+                "kind": "Accessor",
+                "name": "Get",
+                "printedName": "Get()",
+                "children": [
+                  {
+                    "kind": "TypeNominal",
+                    "name": "Int",
+                    "printedName": "Swift.Int",
+                    "usr": "s:Si"
+                  }
+                ],
+                "declKind": "Accessor",
+                "usr": "s:10AxeptioSDK15GppConsentEventV9hashValueSivg",
+                "mangledName": "$s10AxeptioSDK15GppConsentEventV9hashValueSivg",
+                "moduleName": "AxeptioSDK",
+                "implicit": true,
+                "accessorKind": "get"
+              }
+            ]
+          },
+          {
+            "kind": "Function",
+            "name": "hash",
+            "printedName": "hash(into:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Void",
+                "printedName": "()"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "Hasher",
+                "printedName": "Swift.Hasher",
+                "paramValueOwnership": "InOut",
+                "usr": "s:s6HasherV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10AxeptioSDK15GppConsentEventV4hash4intoys6HasherVz_tF",
+            "mangledName": "$s10AxeptioSDK15GppConsentEventV4hash4intoys6HasherVz_tF",
+            "moduleName": "AxeptioSDK",
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          },
+          {
+            "kind": "Function",
+            "name": "==",
+            "printedName": "==(_:_:)",
+            "children": [
+              {
+                "kind": "TypeNominal",
+                "name": "Bool",
+                "printedName": "Swift.Bool",
+                "usr": "s:Sb"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GppConsentEvent",
+                "printedName": "AxeptioSDK.GppConsentEvent",
+                "usr": "s:10AxeptioSDK15GppConsentEventV"
+              },
+              {
+                "kind": "TypeNominal",
+                "name": "GppConsentEvent",
+                "printedName": "AxeptioSDK.GppConsentEvent",
+                "usr": "s:10AxeptioSDK15GppConsentEventV"
+              }
+            ],
+            "declKind": "Func",
+            "usr": "s:10AxeptioSDK15GppConsentEventV2eeoiySbAC_ACtFZ",
+            "mangledName": "$s10AxeptioSDK15GppConsentEventV2eeoiySbAC_ACtFZ",
+            "moduleName": "AxeptioSDK",
+            "static": true,
+            "implicit": true,
+            "funcSelfKind": "NonMutating"
+          }
+        ],
+        "declKind": "Struct",
+        "usr": "s:10AxeptioSDK15GppConsentEventV",
+        "mangledName": "$s10AxeptioSDK15GppConsentEventV",
+        "moduleName": "AxeptioSDK",
+        "declAttributes": [
+          "AccessControl",
+          "RawDocComment"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Sendable",
+            "printedName": "Sendable",
+            "usr": "s:s8SendableP",
+            "mangledName": "$ss8SendableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "SendableMetatype",
+            "printedName": "SendableMetatype",
+            "usr": "s:s16SendableMetatypeP",
+            "mangledName": "$ss16SendableMetatypeP"
+          }
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "AxeptioSDK"
+      },
+      {
         "kind": "Import",
         "name": "OSLog",
         "printedName": "OSLog",
@@ -5055,6 +6338,20 @@
         "name": "SwiftUI",
         "printedName": "SwiftUI",
         "declKind": "Import",
+        "moduleName": "AxeptioSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "AxeptioSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
         "moduleName": "AxeptioSDK",
         "declAttributes": [
           "RawDocComment"
@@ -5091,6 +6388,26 @@
         "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "AxeptioSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "AxeptioSDK",
+        "declAttributes": [
+          "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
         "declKind": "Import",
         "moduleName": "AxeptioSDK",
         "declAttributes": [
@@ -6223,6 +7540,13 @@
         ]
       },
       {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "AxeptioSDK"
+      },
+      {
         "kind": "TypeDecl",
         "name": "LocalConfigurationModel",
         "printedName": "LocalConfigurationModel",
@@ -6303,6 +7627,13 @@
             "mangledName": "$ss9EscapableP"
           }
         ]
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "AxeptioSDK"
       },
       {
         "kind": "TypeDecl",
@@ -7087,6 +8418,13 @@
       },
       {
         "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "AxeptioSDK"
+      },
+      {
+        "kind": "Import",
         "name": "SwiftUI",
         "printedName": "SwiftUI",
         "declKind": "Import",
@@ -7130,6 +8468,13 @@
         "kind": "Import",
         "name": "Observation",
         "printedName": "Observation",
+        "declKind": "Import",
+        "moduleName": "AxeptioSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
         "declKind": "Import",
         "moduleName": "AxeptioSDK"
       },
@@ -7305,6 +8650,16 @@
         "moduleName": "AxeptioSDK",
         "declAttributes": [
           "RawDocComment"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "FactoryKit",
+        "printedName": "FactoryKit",
+        "declKind": "Import",
+        "moduleName": "AxeptioSDK",
+        "declAttributes": [
+          "AccessControl"
         ]
       },
       {
@@ -7691,6 +9046,30 @@
       },
       {
         "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
+        "moduleName": "AxeptioSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftDraw",
+        "printedName": "SwiftDraw",
+        "declKind": "Import",
+        "moduleName": "AxeptioSDK",
+        "declAttributes": [
+          "AccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "AxeptioSDK"
+      },
+      {
+        "kind": "Import",
         "name": "AVFoundation",
         "printedName": "AVFoundation",
         "declKind": "Import",
@@ -7815,16 +9194,6 @@
       },
       {
         "kind": "Import",
-        "name": "FactoryKit",
-        "printedName": "FactoryKit",
-        "declKind": "Import",
-        "moduleName": "AxeptioSDK",
-        "declAttributes": [
-          "AccessControl"
-        ]
-      },
-      {
-        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -7896,10 +9265,31 @@
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
+        "moduleName": "AxeptioSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "os",
+        "printedName": "os",
+        "declKind": "Import",
+        "moduleName": "AxeptioSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "Foundation",
+        "printedName": "Foundation",
+        "declKind": "Import",
         "moduleName": "AxeptioSDK",
         "declAttributes": [
           "RawDocComment"
         ]
+      },
+      {
+        "kind": "Import",
+        "name": "os",
+        "printedName": "os",
+        "declKind": "Import",
+        "moduleName": "AxeptioSDK"
       },
       {
         "kind": "Import",
@@ -7957,6 +9347,13 @@
         "name": "SwiftUI",
         "printedName": "SwiftUI",
         "declKind": "Import",
+        "moduleName": "AxeptioSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
         "moduleName": "AxeptioSDK",
         "declAttributes": [
           "RawDocComment"
@@ -8118,6 +9515,20 @@
         "declAttributes": [
           "RawDocComment"
         ]
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
+        "moduleName": "AxeptioSDK"
+      },
+      {
+        "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "AxeptioSDK"
       },
       {
         "kind": "Import",
@@ -8294,6 +9705,92 @@
             "mangledName": "$ss8SendableP"
           }
         ]
+      },
+      {
+        "kind": "TypeDecl",
+        "name": "UserDefaults",
+        "printedName": "UserDefaults",
+        "declKind": "Class",
+        "usr": "c:objc(cs)NSUserDefaults",
+        "moduleName": "Foundation",
+        "isOpen": true,
+        "objc_name": "NSUserDefaults",
+        "declAttributes": [
+          "ObjC",
+          "NonSendable",
+          "Dynamic"
+        ],
+        "superclassUsr": "c:objc(cs)NSObject",
+        "isExternal": true,
+        "inheritsConvenienceInitializers": true,
+        "superclassNames": [
+          "ObjectiveC.NSObject"
+        ],
+        "conformances": [
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObserving",
+            "printedName": "_KeyValueCodingAndObserving",
+            "usr": "s:10Foundation27_KeyValueCodingAndObservingP",
+            "mangledName": "$s10Foundation27_KeyValueCodingAndObservingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "_KeyValueCodingAndObservingPublishing",
+            "printedName": "_KeyValueCodingAndObservingPublishing",
+            "usr": "s:10Foundation37_KeyValueCodingAndObservingPublishingP",
+            "mangledName": "$s10Foundation37_KeyValueCodingAndObservingPublishingP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CVarArg",
+            "printedName": "CVarArg",
+            "usr": "s:s7CVarArgP",
+            "mangledName": "$ss7CVarArgP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Copyable",
+            "printedName": "Copyable",
+            "usr": "s:s8CopyableP",
+            "mangledName": "$ss8CopyableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomDebugStringConvertible",
+            "printedName": "CustomDebugStringConvertible",
+            "usr": "s:s28CustomDebugStringConvertibleP",
+            "mangledName": "$ss28CustomDebugStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "CustomStringConvertible",
+            "printedName": "CustomStringConvertible",
+            "usr": "s:s23CustomStringConvertibleP",
+            "mangledName": "$ss23CustomStringConvertibleP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Equatable",
+            "printedName": "Equatable",
+            "usr": "s:SQ",
+            "mangledName": "$sSQ"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Escapable",
+            "printedName": "Escapable",
+            "usr": "s:s9EscapableP",
+            "mangledName": "$ss9EscapableP"
+          },
+          {
+            "kind": "Conformance",
+            "name": "Hashable",
+            "printedName": "Hashable",
+            "usr": "s:SH",
+            "mangledName": "$sSH"
+          }
+        ]
       }
     ],
     "json_format_version": 8
@@ -8330,7 +9827,7 @@
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Axeptio.swift",
       "kind": "IntegerLiteral",
-      "offset": 7418,
+      "offset": 7613,
       "length": 3,
       "value": "190"
     },
@@ -8372,98 +9869,112 @@
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Enums\/AnalyticsEventType.swift",
       "kind": "StringLiteral",
-      "offset": 502,
+      "offset": 600,
+      "length": 29,
+      "value": "\"cookies:consent:auto-accept\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Enums\/AnalyticsEventType.swift",
+      "kind": "StringLiteral",
+      "offset": 753,
+      "length": 27,
+      "value": "\"cookies:expiration:change\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Enums\/AnalyticsEventType.swift",
+      "kind": "StringLiteral",
+      "offset": 808,
       "length": 27,
       "value": "\"cookies:vendors:toggle:on\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Enums\/AnalyticsEventType.swift",
       "kind": "StringLiteral",
-      "offset": 558,
+      "offset": 864,
       "length": 28,
       "value": "\"cookies:vendors:toggle:off\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Enums\/AnalyticsEventType.swift",
       "kind": "StringLiteral",
-      "offset": 618,
+      "offset": 924,
       "length": 30,
       "value": "\"cookies:vendors:toggleall:on\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Enums\/AnalyticsEventType.swift",
       "kind": "StringLiteral",
-      "offset": 681,
+      "offset": 987,
       "length": 31,
       "value": "\"cookies:vendors:toggleall:off\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Enums\/AnalyticsEventType.swift",
       "kind": "StringLiteral",
-      "offset": 751,
+      "offset": 1057,
       "length": 38,
       "value": "\"cookies:googleconsenttypes:toggle:on\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Enums\/AnalyticsEventType.swift",
       "kind": "StringLiteral",
-      "offset": 829,
+      "offset": 1135,
       "length": 39,
       "value": "\"cookies:googleconsenttypes:toggle:off\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Enums\/AnalyticsEventType.swift",
       "kind": "StringLiteral",
-      "offset": 911,
+      "offset": 1217,
       "length": 41,
       "value": "\"cookies:googleconsenttypes:toggleall:on\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Enums\/AnalyticsEventType.swift",
       "kind": "StringLiteral",
-      "offset": 996,
+      "offset": 1302,
       "length": 42,
       "value": "\"cookies:googleconsenttypes:toggleall:off\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Enums\/AnalyticsEventType.swift",
       "kind": "StringLiteral",
-      "offset": 1058,
+      "offset": 1364,
       "length": 10,
       "value": "\"app:open\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Enums\/AnalyticsEventType.swift",
       "kind": "StringLiteral",
-      "offset": 1188,
+      "offset": 1494,
       "length": 16,
       "value": "\"cookies:loaded\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Enums\/AnalyticsEventType.swift",
       "kind": "StringLiteral",
-      "offset": 1225,
+      "offset": 1531,
       "length": 11,
       "value": "\"app:close\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Enums\/AnalyticsEventType.swift",
       "kind": "StringLiteral",
-      "offset": 1262,
+      "offset": 1568,
       "length": 20,
       "value": "\"app:att:authorized\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Enums\/AnalyticsEventType.swift",
       "kind": "StringLiteral",
-      "offset": 1304,
+      "offset": 1610,
       "length": 16,
       "value": "\"app:att:denied\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Enums\/AnalyticsEventType.swift",
       "kind": "BooleanLiteral",
-      "offset": 3502,
+      "offset": 4006,
       "length": 5,
       "value": "false"
     },
@@ -8657,6 +10168,188 @@
       "value": "\"ios\""
     },
     {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/GPP\/GppBitWriter.swift",
+      "kind": "IntegerLiteral",
+      "offset": 54,
+      "length": 1,
+      "value": "6"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/GPP\/GppBitWriter.swift",
+      "kind": "IntegerLiteral",
+      "offset": 96,
+      "length": 2,
+      "value": "12"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/GPP\/GppBitWriter.swift",
+      "kind": "StringLiteral",
+      "offset": 140,
+      "length": 66,
+      "value": "\"ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/GPP\/GppBitWriter.swift",
+      "kind": "Array",
+      "offset": 240,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/GPP\/GppStore.swift",
+      "kind": "StringLiteral",
+      "offset": 97,
+      "length": 22,
+      "value": "\"IABGPP_HDR_GppString\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/GPP\/GppStore.swift",
+      "kind": "StringLiteral",
+      "offset": 149,
+      "length": 20,
+      "value": "\"IABGPP_HDR_Version\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/GPP\/GppStore.swift",
+      "kind": "StringLiteral",
+      "offset": 200,
+      "length": 21,
+      "value": "\"IABGPP_HDR_Sections\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/GPP\/GppStore.swift",
+      "kind": "StringLiteral",
+      "offset": 250,
+      "length": 15,
+      "value": "\"IABGPP_GppSID\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/GPP\/GppStore.swift",
+      "kind": "StringLiteral",
+      "offset": 299,
+      "length": 17,
+      "value": "\"IABGPP_7_String\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/GPP\/GppStore.swift",
+      "kind": "StringLiteral",
+      "offset": 347,
+      "length": 20,
+      "value": "\"axeptioGppConfigId\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/GPP\/UsNatGppEncoder.swift",
+      "kind": "IntegerLiteral",
+      "offset": 192,
+      "length": 1,
+      "value": "7"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/GPP\/UsNatGppEncoder.swift",
+      "kind": "IntegerLiteral",
+      "offset": 222,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/GPP\/UsNatGppEncoder.swift",
+      "kind": "IntegerLiteral",
+      "offset": 261,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/GPP\/UsNatGppEncoder.swift",
+      "kind": "IntegerLiteral",
+      "offset": 297,
+      "length": 1,
+      "value": "6"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/GPP\/UsNatGppEncoder.swift",
+      "kind": "IntegerLiteral",
+      "offset": 336,
+      "length": 1,
+      "value": "6"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/GPP\/UsNatGppEncoder.swift",
+      "kind": "IntegerLiteral",
+      "offset": 373,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/GPP\/UsNatGppEncoder.swift",
+      "kind": "IntegerLiteral",
+      "offset": 413,
+      "length": 1,
+      "value": "4"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/GPP\/UsNatGppEncoder.swift",
+      "kind": "IntegerLiteral",
+      "offset": 462,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/GPP\/UsNatGppEncoder.swift",
+      "kind": "IntegerLiteral",
+      "offset": 502,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/GPP\/UsNatGppEncoder.swift",
+      "kind": "IntegerLiteral",
+      "offset": 542,
+      "length": 1,
+      "value": "2"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/GPP\/UsNatGppEncoder.swift",
+      "kind": "IntegerLiteral",
+      "offset": 589,
+      "length": 2,
+      "value": "16"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/GPP\/UsNatGppEncoder.swift",
+      "kind": "IntegerLiteral",
+      "offset": 634,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/GPP\/UsNatGppEncoder.swift",
+      "kind": "IntegerLiteral",
+      "offset": 679,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/GPP\/UsNatGppEncoder.swift",
+      "kind": "IntegerLiteral",
+      "offset": 721,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/GPP\/UsNatGppEncoder.swift",
+      "kind": "IntegerLiteral",
+      "offset": 752,
+      "length": 1,
+      "value": "1"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/GPP\/UsNatGppEncoder.swift",
+      "kind": "IntegerLiteral",
+      "offset": 782,
+      "length": 1,
+      "value": "2"
+    },
+    {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Helpers\/AxeptioLog.swift",
       "kind": "StringLiteral",
       "offset": 339,
@@ -8690,6 +10383,27 @@
       "offset": 312,
       "length": 5,
       "value": "\"ttf\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Helpers\/IPhoneDuo.swift",
+      "kind": "StringLiteral",
+      "offset": 66,
+      "length": 12,
+      "value": "\"iPhone19,4\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Helpers\/IPhoneDuo.swift",
+      "kind": "IntegerLiteral",
+      "offset": 625,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Helpers\/IPhoneDuo.swift",
+      "kind": "BooleanLiteral",
+      "offset": 775,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/ColorSchemeModel.swift",
@@ -8792,84 +10506,84 @@
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/CookieStepCardModel.swift",
       "kind": "StringLiteral",
-      "offset": 755,
+      "offset": 978,
       "length": 69,
       "value": "\"https:\/\/www.axept.io\/hs-fs\/hubfs\/axeptio-publishers-logo-cookie.png\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/CookieStepCardModel.swift",
       "kind": "StringLiteral",
-      "offset": 842,
+      "offset": 1065,
       "length": 24,
       "value": "\"Analytics & Statistics\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/CookieStepCardModel.swift",
       "kind": "StringLiteral",
-      "offset": 889,
+      "offset": 1112,
       "length": 151,
       "value": "\"In order to improve your experience, we need to count and measure events on this website, what pages you view, how long you stay on the content, etc.\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/CookieStepCardModel.swift",
       "kind": "StringLiteral",
-      "offset": 1138,
+      "offset": 1361,
       "length": 69,
       "value": "\"https:\/\/www.axept.io\/hs-fs\/hubfs\/axeptio-publishers-logo-cookie.png\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/CookieStepCardModel.swift",
       "kind": "StringLiteral",
-      "offset": 1225,
+      "offset": 1448,
       "length": 17,
       "value": "\"User experience\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/CookieStepCardModel.swift",
       "kind": "StringLiteral",
-      "offset": 1265,
+      "offset": 1488,
       "length": 90,
       "value": "\"Our mission is to help you have the most delightful experience while browsing our pages.\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/CookieStepCardModel.swift",
       "kind": "StringLiteral",
-      "offset": 1463,
+      "offset": 1686,
       "length": 69,
       "value": "\"https:\/\/www.axept.io\/hs-fs\/hubfs\/axeptio-publishers-logo-cookie.png\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/CookieStepCardModel.swift",
       "kind": "StringLiteral",
-      "offset": 1550,
+      "offset": 1773,
       "length": 28,
       "value": "\"Performance and Monitoring\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/CookieStepCardModel.swift",
       "kind": "StringLiteral",
-      "offset": 1601,
+      "offset": 1824,
       "length": 187,
       "value": "\"Any website can lag or crash. To limit these kinds of incidents, we would like to load third-party scripts that enable us to monitor performances and errors occurring during your visit.\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/CookieStepCardModel.swift",
       "kind": "StringLiteral",
-      "offset": 1892,
+      "offset": 2115,
       "length": 69,
       "value": "\"https:\/\/www.axept.io\/hs-fs\/hubfs\/axeptio-publishers-logo-cookie.png\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/CookieStepCardModel.swift",
       "kind": "StringLiteral",
-      "offset": 1979,
+      "offset": 2202,
       "length": 23,
       "value": "\"Customer Relationship\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/CookieStepCardModel.swift",
       "kind": "StringLiteral",
-      "offset": 2025,
+      "offset": 2248,
       "length": 198,
       "value": "\"CRM are tools used by our team to handle lead qualification and customer relationship management. With the help of these tools, we're able to keep track of our prospects precisely and effectively.\""
     },
@@ -9093,44 +10807,128 @@
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/Publisher\/PublisherVendorModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 788,
+      "offset": 837,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/Publisher\/PublisherVendorModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 792,
+      "offset": 841,
       "length": 4,
       "value": "9999"
     },
     {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/Publisher\/TCFConsentSelection+FrozenDisclosure.swift",
+      "kind": "Array",
+      "offset": 185,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/Publisher\/TCFConsentSelection+FrozenDisclosure.swift",
+      "kind": "Array",
+      "offset": 233,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/Publisher\/TCFConsentSelection+PurposeChoice.swift",
+      "kind": "Array",
+      "offset": 144,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/Publisher\/TCFConsentSelection+PurposeChoice.swift",
+      "kind": "Array",
+      "offset": 184,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/Publisher\/TCFConsentSelection+PurposeChoice.swift",
+      "kind": "Array",
+      "offset": 225,
+      "length": 2,
+      "value": "[]"
+    },
+    {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/Publisher\/TCFConsentSelection.swift",
       "kind": "Array",
-      "offset": 655,
+      "offset": 877,
       "length": 15,
       "value": "[1, 3, 4, 5, 6]"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/Publisher\/TCFConsentSelection.swift",
       "kind": "BooleanLiteral",
-      "offset": 1323,
+      "offset": 1701,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/Publisher\/TCFConsentSelection.swift",
       "kind": "Array",
-      "offset": 1358,
+      "offset": 1736,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/Publisher\/TCFConsentSelection.swift",
       "kind": "Array",
-      "offset": 1397,
+      "offset": 1775,
       "length": 2,
       "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/Publisher\/TCFConsentSelection.swift",
+      "kind": "Array",
+      "offset": 1818,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/Publisher\/TCFConsentSelection.swift",
+      "kind": "Array",
+      "offset": 1867,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/Publisher\/TCFConsentSelection.swift",
+      "kind": "Array",
+      "offset": 1917,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/Publisher\/TCFVendorNameAliases.swift",
+      "kind": "Dictionary",
+      "offset": 70,
+      "length": 6837,
+      "value": "[(\"_livechat\", \"_LiveChat\"), (\"abtasty\", \"ABtasty\"), (\"acquia_lift\", \"Acquia_Lift\"), (\"actito\", \"Actito\"), (\"activecampaign\", \"ActiveCampaign\"), (\"adformcookie\", \"adformCookie\"), (\"admo_tv\", \"Admo_TV\"), (\"adobe\", \"Adobe\"), (\"adroll\", \"AdRoll\"), (\"advertising.com\", \"Advertising.com\"), (\"affilae\", \"Affilae\"), (\"aircall\", \"AirCall\"), (\"albacross\", \"Albacross\"), (\"amazon\", \"Amazon\"), (\"amelia\", \"Amelia\"), (\"appvizer\", \"Appvizer\"), (\"asayer\", \"Asayer\"), (\"at_internet\", \"AT Internet\"), (\"avisverifies\", \"AvisVerifies\"), (\"batch\", \"Batch\"), (\"beamer\", \"Beamer\"), (\"benchmark_email\", \"Benchmark Email\"), (\"bing\", \"Bing\"), (\"bluekai\", \"Bluekai\"), (\"brains\", \"Brains\"), (\"bugsnag\", \"Bugsnag\"), (\"calendly\", \"Calendly\"), (\"carts_guru\", \"Carts_Guru\"), (\"cj\", \"CJ\"), (\"cloudflare\", \"CloudFlare\"), (\"cloze\", \"Cloze\"), (\"contentsquare\", \"ContentSquare\"), (\"cquotient\", \"CQuotient\"), (\"create2sell\", \"Create2Sell\"), (\"criteo\", \"Criteo\"), (\"customer.io\", \"Customer.io\"), (\"dailymotion\", \"Dailymotion\"), (\"dataxu\", \"Dataxu\"), (\"disqus\", \"Disqus\"), (\"dokan\", \"DOKAN\"), (\"double_click\", \"Double_Click\"), (\"dynatrace\", \"Dynatrace\"), (\"early_birds\", \"Early_Birds\"), (\"eloqua\", \"Eloqua\"), (\"equistation\", \"EquiStation\"), (\"eulerian\", \"Eulerian\"), (\"eventbrite\", \"EventBrite\"), (\"ezoic\", \"Ezoic\"), (\"facebook_conversion_tracking\", \"Facebook Conversion Tracking\"), (\"facebook_custom_audiences\", \"Facebook Custom Audiences\"), (\"farmahope_chat\", \"FarmaHope Chat\"), (\"fathom\", \"Fathom\"), (\"freespee\", \"Freespee\"), (\"freshsales\", \"FreshSales\"), (\"frontapp\", \"Frontapp\"), (\"gamned\", \"Gamned\"), (\"getquanty\", \"GetQuanty\"), (\"getresponse\", \"GetResponse\"), (\"gobot\", \"GoBot\"), (\"google_ads\", \"Google_Ads\"), (\"google_conversion_linker\", \"Google_Conversion_Linker\"), (\"google_conversion_tracking\", \"Google_Conversion_Tracking\"), (\"google_recaptcha\", \"GoogleRecaptcha\"), (\"google_remarketing\", \"GoogleRemarketing\"), (\"hellobar\", \"Hellobar\"), (\"helloretail\", \"HelloRetail\"), (\"hellosign\", \"HelloSign\"), (\"highcobox\", \"HighcoBox\"), (\"hypo\", \"Hypo\"), (\"ide\", \"IDE\"), (\"improve_digital\", \"Improve Digital\"), (\"index_exchange\", \"Index Exchange\"), (\"insider\", \"Insider\"), (\"insightly\", \"Insightly\"), (\"inspectlet\", \"Inspectlet\"), (\"iponwebbidswitch\", \"IponWebBidSwitch\"), (\"joonbot\", \"Joonbot\"), (\"kameleoon\", \"Kameleoon\"), (\"keyade\", \"Keyade\"), (\"labellium\", \"Labellium\"), (\"laedtheway\", \"LaedtheWay\"), (\"lasociétémétéo_villes\", \"LasociétéMétéo-Villes\"), (\"leboncoin\", \"Leboncoin\"), (\"linkedin\", \"Linkedin\"), (\"live_agent\", \"Live_Agent\"), (\"livequanty\", \"LiveQuanty\"), (\"liveramp\", \"LiveRamp\"), (\"logrocket\", \"logRocket\"), (\"magnetis\", \"Magnetis\"), (\"mailchimp\", \"MailChimp\"), (\"mailmunch\", \"MailMunch\"), (\"mapbox\", \"MapBox\"), (\"matomo\", \"Matomo\"), (\"mautic\", \"Mautic\"), (\"media.net\", \"Media.net\"), (\"mediamat\", \"Mediamat\"), (\"mediarithmics\", \"Mediarithmics\"), (\"memberstack\", \"Memberstack\"), (\"messenger\", \"Messenger\"), (\"meta_i\/o\", \"Meta I\/O\"), (\"monster_insight\", \"Monster_Insight\"), (\"mouseflow\", \"MouseFlow\"), (\"mozoo\", \"Mozoo\"), (\"mtcaptcha\", \"MTCaptcha\"), (\"netaffiliation\", \"Netaffiliation\"), (\"neural.one\", \"NEURAL.ONE\"), (\"newrelic\", \"Newrelic\"), (\"numberly\", \"Numberly\"), (\"oktopost\", \"Oktopost\"), (\"olapic\", \"Olapic\"), (\"omnisend\", \"Omnisend\"), (\"omnitag\", \"Omnitag\"), (\"omniture_sitecatalyst\", \"Omniture_SiteCatalyst\"), (\"one_signal\", \"One_Signal\"), (\"optimizely\", \"Optimizely\"), (\"outbrain\", \"Outbrain\"), (\"pagefair\", \"PageFair\"), (\"pandadoc\", \"Pandadoc\"), (\"piio\", \"Piio\"), (\"pixelme\", \"PixelMe\"), (\"plausible\", \"Plausible\"), (\"plezi\", \"Plezi\"), (\"polylang\", \"Polylang\"), (\"profitwell\", \"Profitwell\"), (\"programmatique_dv_360\", \"Programmatique DV 360\"), (\"pubmatic\", \"Pubmatic\"), (\"pxcelbcnlcy\", \"pxcelBcnLcy\"), (\"qubit\", \"Qubit\"), (\"questionpro\", \"QuestionPro\"), (\"rakuten_affiliate\", \"Rakuten_affiliate\"), (\"realytics\", \"Realytics\"), (\"reviews\", \"Reviews\"), (\"rubicon_project\", \"Rubicon_Project\"), (\"salecycle\", \"SaleCycle\"), (\"salesforce\", \"SalesForce\"), (\"sarbacane\", \"Sarbacane\"), (\"selligent\", \"Selligent\"), (\"sellsy\", \"Sellsy\"), (\"semrush\", \"SemRush\"), (\"sendinblue\", \"SendinBlue\"), (\"sentry\", \"Sentry\"), (\"silverpop\", \"Silverpop\"), (\"skaze\", \"Skaze\"), (\"skimlinks\", \"Skimlinks\"), (\"smart_adserver\", \"smart-adserver\"), (\"smartcrawl\", \"SmartCrawl\"), (\"smartlook\", \"Smartlook\"), (\"smartsupp\", \"Smartsupp\"), (\"smsfactor\", \"SMSFactor\"), (\"snap_pixel\", \"Snap_Pixel\"), (\"snapcall\", \"Snapcall\"), (\"snapchat\", \"Snapchat\"), (\"sociomantic\", \"Sociomantic\"), (\"speed_curve\", \"Speed_Curve\"), (\"spread\", \"Spread\"), (\"squarespace\", \"Squarespace\"), (\"sugarcrm\", \"SugarCRM\"), (\"sumo\", \"Sumo\"), (\"surveygizmo\", \"SurveyGizmo\"), (\"surveymonkey\", \"SurveyMonkey\"), (\"taboola\", \"Taboola\"), (\"tapad\", \"Tapad\"), (\"taud\", \"TAUD\"), (\"tawk.to\", \"Tawk.to\"), (\"teads\", \"Teads\"), (\"thetrade_desk\", \"TheTrade Desk\"), (\"tidio\", \"Tidio\"), (\"tiktok\", \"TikTok\"), (\"time_one_affiliation\", \"Time_One_Affiliation\"), (\"toky_woky\", \"Toky_Woky\"), (\"tower_data\", \"Tower_Data\"), (\"tradedoubler\", \"Tradedoubler\"), (\"tradelab\", \"Tradelab\"), (\"tree_nation\", \"Tree_Nation\"), (\"triplelift\", \"TripleLift\"), (\"twilio_sendgrid\", \"Twilio_SendGrid\"), (\"twitter\", \"Twitter\"), (\"typeform\", \"TypeForm\"), (\"visiblee\", \"Visiblee\"), (\"visitor_analytics\", \"Visitor_Analytics\"), (\"w3_total_cache_plugin\", \"W3_Total_Cache plugin\"), (\"warfare_plugins\", \"Warfare_plugins\"), (\"webmecanik\", \"Webmecanik\"), (\"weborama\", \"Weborama\"), (\"whatsapp\", \"WhatsApp\"), (\"whoisvisiting\", \"WhoIsVisiting\"), (\"wisepop\", \"Wisepop\"), (\"wootracker\", \"wooTracker\"), (\"xeno\", \"Xeno\"), (\"xiti\", \"Xiti\"), (\"yahoo\", \"Yahoo\"), (\"yahoo_small_business\", \"Yahoo_Small_Business\"), (\"yandex_metrica\", \"Yandex_Metrica\"), (\"youtube\", \"Youtube\"), (\"zoho\", \"Zoho\")]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/VendorCategoryModel.swift",
+      "kind": "StringLiteral",
+      "offset": 613,
+      "length": 14,
+      "value": "\"targeted_ads\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/VendorCategoryModel.swift",
+      "kind": "StringLiteral",
+      "offset": 752,
+      "length": 17,
+      "value": "\"social_networks\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/VendorCategoryModel.swift",
+      "kind": "StringLiteral",
+      "offset": 788,
+      "length": 9,
+      "value": "\"como_v2\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/GoogleConsentV2.swift",
@@ -9163,21 +10961,21 @@
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/HeroModel.swift",
       "kind": "StringLiteral",
-      "offset": 195,
+      "offset": 1737,
       "length": 85,
       "value": "\"https:\/\/miro.medium.com\/v2\/resize:fit:1358\/format:webp\/1*oeqoYJQEuRXnI1jrPIb2pQ.png\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/HeroModel.swift",
       "kind": "StringLiteral",
-      "offset": 297,
+      "offset": 1839,
       "length": 36,
       "value": "\"Your Tracking Choice, Your Control\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/HeroModel.swift",
       "kind": "StringLiteral",
-      "offset": 356,
+      "offset": 1898,
       "length": 258,
       "value": "\"A pop-in will ask whether you’d like to allow or decline tracking. Your decision will update your previous cookie preferences.\nIf you previously accepted cookies but choose to decline tracking, the related cookies will be deleted to respect your choice.\""
     },
@@ -9252,6 +11050,41 @@
       "value": "false"
     },
     {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/RemoteConfigurationModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2064,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/RemoteConfigurationModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3707,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/RemoteConfigurationModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3784,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/RemoteConfigurationModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3835,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/RemoteConfigurationModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 3863,
+      "length": 4,
+      "value": "true"
+    },
+    {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/RootStepInfoModel.swift",
       "kind": "IntegerLiteral",
       "offset": 338,
@@ -9268,35 +11101,35 @@
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Request\/BrandsConsentsRequest.swift",
       "kind": "IntegerLiteral",
-      "offset": 727,
+      "offset": 754,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Request\/BrandsConsentsRequest.swift",
       "kind": "StringLiteral",
-      "offset": 1141,
+      "offset": 1168,
       "length": 19,
       "value": "\"analytics_storage\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Request\/BrandsConsentsRequest.swift",
       "kind": "StringLiteral",
-      "offset": 1194,
+      "offset": 1221,
       "length": 12,
       "value": "\"ad_storage\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Request\/BrandsConsentsRequest.swift",
       "kind": "StringLiteral",
-      "offset": 1241,
+      "offset": 1268,
       "length": 14,
       "value": "\"ad_user_data\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Request\/BrandsConsentsRequest.swift",
       "kind": "StringLiteral",
-      "offset": 1297,
+      "offset": 1324,
       "length": 20,
       "value": "\"ad_personalization\""
     },
@@ -9324,14 +11157,14 @@
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Request\/PublisherConsentsRequest.swift",
       "kind": "BooleanLiteral",
-      "offset": 312,
+      "offset": 348,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Response\/Publisher\/TCFResponse.swift",
       "kind": "StringLiteral",
-      "offset": 2094,
+      "offset": 2120,
       "length": 5,
       "value": "\"_id\""
     },
@@ -9380,7 +11213,14 @@
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Modules\/Cookie\/Cookie\/CookieView.swift",
       "kind": "FloatLiteral",
-      "offset": 219,
+      "offset": 218,
+      "length": 4,
+      "value": "48.0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Modules\/Cookie\/Cookie\/CookieView.swift",
+      "kind": "FloatLiteral",
+      "offset": 272,
       "length": 7,
       "value": "-1000.0"
     },
@@ -9394,7 +11234,7 @@
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Modules\/Cookie\/Cookie\/CookieViewModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1237,
+      "offset": 3827,
       "length": 5,
       "value": "false"
     },
@@ -9408,9 +11248,30 @@
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Modules\/Cookie\/CookieDetails\/Brand\/CookieBrandsDetailsViewModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 965,
+      "offset": 1479,
       "length": 5,
       "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Modules\/Cookie\/CookieDetails\/Brand\/Subviews\/CookieBrandsRowStyle.swift",
+      "kind": "FloatLiteral",
+      "offset": 136,
+      "length": 3,
+      "value": "8.0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Modules\/Cookie\/CookieDetails\/Brand\/Subviews\/CookieBrandsRowStyle.swift",
+      "kind": "FloatLiteral",
+      "offset": 181,
+      "length": 4,
+      "value": "16.0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Modules\/Cookie\/CookieDetails\/Brand\/Subviews\/CookieBrandsRowStyle.swift",
+      "kind": "FloatLiteral",
+      "offset": 232,
+      "length": 4,
+      "value": "10.0"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Modules\/Cookie\/CookieDetails\/Brand\/Subviews\/CookieDetailsBrandsSectionView.swift",
@@ -9429,63 +11290,63 @@
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Modules\/Cookie\/CookieDetails\/Brand\/Subviews\/CookieDetailsBrandsSectionView.swift",
       "kind": "StringLiteral",
-      "offset": 6280,
+      "offset": 7089,
       "length": 21,
       "value": "\"Google Consent Mode\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Modules\/Cookie\/CookieDetails\/Brand\/Subviews\/CookieDetailsBrandsSectionView.swift",
       "kind": "StringLiteral",
-      "offset": 6409,
+      "offset": 7218,
       "length": 12,
       "value": "\"ad_storage\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Modules\/Cookie\/CookieDetails\/Brand\/Subviews\/CookieDetailsBrandsSectionView.swift",
       "kind": "StringLiteral",
-      "offset": 6475,
+      "offset": 7284,
       "length": 12,
       "value": "\"Ad Storage\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Modules\/Cookie\/CookieDetails\/Brand\/Subviews\/CookieDetailsBrandsSectionView.swift",
       "kind": "StringLiteral",
-      "offset": 6518,
+      "offset": 7327,
       "length": 32,
       "value": "\"Storage of advertising cookies\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Modules\/Cookie\/CookieDetails\/Brand\/Subviews\/CookieDetailsBrandsSectionView.swift",
       "kind": "BooleanLiteral",
-      "offset": 6580,
+      "offset": 7389,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Modules\/Cookie\/CookieDetails\/Brand\/Subviews\/CookieDetailsBrandsSectionView.swift",
       "kind": "StringLiteral",
-      "offset": 6625,
+      "offset": 7434,
       "length": 41,
       "value": "\"https:\/\/business.safety.google\/privacy\/\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Modules\/Cookie\/CookieDetails\/Brand\/Subviews\/CookieDetailsBrandsSectionView.swift",
       "kind": "BooleanLiteral",
-      "offset": 6796,
+      "offset": 7605,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Modules\/Cookie\/CookieDetails\/Brand\/Subviews\/CookieDetailsBrandsSectionView.swift",
       "kind": "StringLiteral",
-      "offset": 6876,
+      "offset": 7685,
       "length": 26,
       "value": "\"Data Sharing with Google\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Modules\/Cookie\/CookieDetails\/Brand\/Subviews\/CookieDetailsBrandsSectionView.swift",
       "kind": "BooleanLiteral",
-      "offset": 7084,
+      "offset": 7920,
       "length": 4,
       "value": "true"
     },
@@ -9506,7 +11367,7 @@
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Modules\/Cookie\/CookieDetails\/Publisher\/CookiePublisherDetailsViewModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1568,
+      "offset": 1616,
       "length": 5,
       "value": "false"
     },
@@ -9639,40 +11500,47 @@
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Modules\/Cookie\/CookieDetails\/Publisher\/Subviews\/CookiePublisherDetailsSectionView.swift",
       "kind": "BooleanLiteral",
-      "offset": 5003,
+      "offset": 4855,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Modules\/Cookie\/CookieDetails\/Publisher\/Subviews\/CookiePublisherDetailsSectionView.swift",
       "kind": "FloatLiteral",
-      "offset": 5171,
+      "offset": 5023,
       "length": 3,
       "value": "0.0"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Modules\/Cookie\/CookieDetails\/Publisher\/Subviews\/CookiePublisherDetailsSectionView.swift",
       "kind": "IntegerLiteral",
-      "offset": 5280,
+      "offset": 5132,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Modules\/Cookie\/CookieDetails\/Publisher\/Subviews\/CookiePublisherDetailsSectionView.swift",
       "kind": "BooleanLiteral",
-      "offset": 5349,
+      "offset": 5201,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Modules\/Cookie\/CookieDetails\/Publisher\/Subviews\/CookiePublisherDetailsSectionView.swift",
       "kind": "BooleanLiteral",
-      "offset": 5457,
+      "offset": 5288,
       "length": 4,
       "value": "true"
     },
     {
-      "filePath": "@__swiftmacro_10AxeptioSDK0044CookiePublisherDetailsSectionViewswift_eEBHofMX158_0_33_E2E56A8D695730D979FD1CEB07791444Ll7PreviewfMf_.swift",
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Modules\/Cookie\/CookieDetails\/Publisher\/Subviews\/CookiePublisherDetailsSectionView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 5353,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "@__swiftmacro_10AxeptioSDK0044CookiePublisherDetailsSectionViewswift_eEBHofMX151_0_33_E2E56A8D695730D979FD1CEB07791444Ll7PreviewfMf_.swift",
       "kind": "BooleanLiteral",
       "offset": 676,
       "length": 4,
@@ -9737,77 +11605,98 @@
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Modules\/Root\/RootView.swift",
       "kind": "Array",
-      "offset": 477,
+      "offset": 554,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Networking\/Endpoint.swift",
       "kind": "Array",
-      "offset": 447,
+      "offset": 489,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Networking\/Endpoint.swift",
       "kind": "Dictionary",
-      "offset": 514,
+      "offset": 556,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Networking\/Endpoint.swift",
+      "kind": "Array",
+      "offset": 605,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Networking\/Endpoint.swift",
       "kind": "BooleanLiteral",
-      "offset": 548,
+      "offset": 638,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Networking\/Endpoint.swift",
       "kind": "Array",
-      "offset": 1121,
+      "offset": 1258,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Networking\/Endpoint.swift",
       "kind": "Dictionary",
-      "offset": 1188,
+      "offset": 1325,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Networking\/Endpoint.swift",
+      "kind": "Array",
+      "offset": 1374,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Networking\/Endpoint.swift",
       "kind": "BooleanLiteral",
-      "offset": 1222,
+      "offset": 1407,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Networking\/Endpoint.swift",
       "kind": "Array",
-      "offset": 1845,
+      "offset": 2076,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Networking\/Endpoint.swift",
       "kind": "Dictionary",
-      "offset": 1912,
+      "offset": 2143,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Networking\/Endpoint.swift",
+      "kind": "Array",
+      "offset": 2192,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Networking\/Endpoint.swift",
       "kind": "BooleanLiteral",
-      "offset": 1946,
+      "offset": 2225,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Networking\/Endpoints\/HeadlessEndpoints.swift",
       "kind": "StringLiteral",
-      "offset": 480,
+      "offset": 220,
       "length": 5,
       "value": "\"ios\""
     },
@@ -9845,6 +11734,34 @@
       "offset": 163,
       "length": 8,
       "value": "\"DELETE\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Networking\/IdentityHeader.swift",
+      "kind": "StringLiteral",
+      "offset": 78,
+      "length": 17,
+      "value": "\"X-Axeptio-Token\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Networking\/IdentityHeader.swift",
+      "kind": "StringLiteral",
+      "offset": 118,
+      "length": 15,
+      "value": "\"X-SDK-Version\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Networking\/IdentityHeader.swift",
+      "kind": "StringLiteral",
+      "offset": 156,
+      "length": 15,
+      "value": "\"X-App-Version\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Networking\/IdentityHeader.swift",
+      "kind": "StringLiteral",
+      "offset": 193,
+      "length": 14,
+      "value": "\"X-App-Domain\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Networking\/Retry.swift",
@@ -9898,21 +11815,21 @@
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Repositories\/AnalyticsContextProvider.swift",
       "kind": "StringLiteral",
-      "offset": 1789,
+      "offset": 1773,
       "length": 56,
       "value": "\"AppleWebKit\/605.1.15 (KHTML, like Gecko) Mobile\/15E148\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Repositories\/AnalyticsContextProvider.swift",
       "kind": "StringLiteral",
-      "offset": 2452,
+      "offset": 3406,
       "length": 27,
       "value": "\"sdk-app-native-ios-brands\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Repositories\/AnalyticsContextProvider.swift",
       "kind": "StringLiteral",
-      "offset": 2507,
+      "offset": 3461,
       "length": 24,
       "value": "\"sdk-app-native-ios-tcf\""
     },
@@ -9940,65 +11857,149 @@
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Repositories\/AnalyticsRepository.swift",
       "kind": "Dictionary",
-      "offset": 2027,
+      "offset": 2172,
       "length": 3,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Repositories\/AnalyticsRepository.swift",
       "kind": "Array",
-      "offset": 2121,
+      "offset": 2266,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Repositories\/AnalyticsRepository.swift",
       "kind": "BooleanLiteral",
-      "offset": 4044,
+      "offset": 4189,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Repositories\/ConfigurationRepository.swift",
       "kind": "BooleanLiteral",
-      "offset": 1039,
+      "offset": 1125,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Repositories\/CookieRepository.swift",
       "kind": "Array",
-      "offset": 834,
+      "offset": 1027,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Repositories\/CookieRepository.swift",
       "kind": "Array",
-      "offset": 1084,
+      "offset": 1277,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Repositories\/CookieRepository.swift",
+      "kind": "Array",
+      "offset": 8809,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Repositories\/CookieRepository.swift",
       "kind": "BooleanLiteral",
-      "offset": 10415,
+      "offset": 17863,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Repositories\/CookieRepository.swift",
       "kind": "BooleanLiteral",
-      "offset": 11052,
+      "offset": 18591,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Repositories\/CookieRepository.swift",
       "kind": "BooleanLiteral",
-      "offset": 11086,
+      "offset": 18625,
       "length": 5,
       "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Repositories\/ImageCache.swift",
+      "kind": "IntegerLiteral",
+      "offset": 369,
+      "length": 2,
+      "value": "20"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Repositories\/ImageCache.swift",
+      "kind": "IntegerLiteral",
+      "offset": 403,
+      "length": 10,
+      "value": "50000000"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Repositories\/ImageCache.swift",
+      "kind": "Dictionary",
+      "offset": 535,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Repositories\/ImageCache.swift",
+      "kind": "Dictionary",
+      "offset": 648,
+      "length": 3,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Repositories\/ImageCache.swift",
+      "kind": "Array",
+      "offset": 695,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Repositories\/ImageCache.swift",
+      "kind": "StringLiteral",
+      "offset": 5960,
+      "length": 19,
+      "value": "\"axeptio.imgix.net\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Repositories\/ImageCache.swift",
+      "kind": "Array",
+      "offset": 6021,
+      "length": 32,
+      "value": "[\"auto\", \"fit\", \"w\", \"h\", \"dpr\"]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Repositories\/ImageCache.swift",
+      "kind": "FloatLiteral",
+      "offset": 6099,
+      "length": 3,
+      "value": "0.4"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Repositories\/ImageCache.swift",
+      "kind": "FloatLiteral",
+      "offset": 6142,
+      "length": 3,
+      "value": "1.1"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Repositories\/ImageCache.swift",
+      "kind": "IntegerLiteral",
+      "offset": 7968,
+      "length": 1,
+      "value": "3"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Repositories\/ImageCache.swift",
+      "kind": "IntegerLiteral",
+      "offset": 8015,
+      "length": 4,
+      "value": "4096"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Repositories\/PermissionsRepository.swift",
@@ -10012,7 +12013,7 @@
       "kind": "StringLiteral",
       "offset": 393,
       "length": 7,
-      "value": "\"1.4.1\""
+      "value": "\"1.5.0\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/AnalyticsEventQueue.swift",
@@ -10029,156 +12030,268 @@
       "value": "\"axeptioUserToken\""
     },
     {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConfigurationStore.swift",
+      "kind": "StringLiteral",
+      "offset": 3981,
+      "length": 38,
+      "value": "\"0123456789abcdefghijklmnopqrstuvwxyz\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsBacking.swift",
+      "kind": "Array",
+      "offset": 800,
+      "length": 2,
+      "value": "[]"
+    },
+    {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
       "kind": "StringLiteral",
-      "offset": 209,
+      "offset": 507,
       "length": 19,
       "value": "\"publisherConfigId\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
       "kind": "StringLiteral",
-      "offset": 277,
+      "offset": 575,
       "length": 28,
       "value": "\"publisherAcceptedVendorIds\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
       "kind": "StringLiteral",
-      "offset": 360,
+      "offset": 658,
+      "length": 34,
+      "value": "\"publisherLegIntAcceptedVendorIds\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
+      "kind": "StringLiteral",
+      "offset": 753,
       "length": 34,
       "value": "\"publisherLegIntRejectedVendorIds\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
       "kind": "StringLiteral",
-      "offset": 436,
+      "offset": 829,
       "length": 21,
       "value": "\"publisherAcceptsAll\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
       "kind": "StringLiteral",
-      "offset": 499,
+      "offset": 892,
       "length": 21,
       "value": "\"publisherCmpVersion\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
       "kind": "StringLiteral",
-      "offset": 558,
+      "offset": 963,
+      "length": 29,
+      "value": "\"publisherDisclosedVendorIds\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
+      "kind": "StringLiteral",
+      "offset": 1039,
+      "length": 26,
+      "value": "\"publisherCustomVendorIds\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
+      "kind": "StringLiteral",
+      "offset": 1115,
+      "length": 29,
+      "value": "\"publisherSelectedPurposeIds\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
+      "kind": "StringLiteral",
+      "offset": 1200,
+      "length": 35,
+      "value": "\"publisherSelectedLegIntPurposeIds\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
+      "kind": "StringLiteral",
+      "offset": 1292,
+      "length": 36,
+      "value": "\"publisherSelectedSpecialFeatureIds\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
+      "kind": "StringLiteral",
+      "offset": 1366,
       "length": 16,
       "value": "\"brandsConfigId\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
       "kind": "StringLiteral",
-      "offset": 620,
+      "offset": 1428,
       "length": 25,
       "value": "\"brandsAcceptedVendorIds\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
       "kind": "StringLiteral",
-      "offset": 688,
+      "offset": 1496,
       "length": 22,
       "value": "\"brandsShownVendorIds\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
       "kind": "StringLiteral",
-      "offset": 756,
+      "offset": 1563,
+      "length": 24,
+      "value": "\"brandsShownVendorNames\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
+      "kind": "StringLiteral",
+      "offset": 1636,
+      "length": 28,
+      "value": "\"brandsShownVendorNamesById\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
+      "kind": "StringLiteral",
+      "offset": 1710,
       "length": 25,
       "value": "\"brandsGoogleConsentMode\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
       "kind": "StringLiteral",
-      "offset": 836,
+      "offset": 1790,
       "length": 34,
       "value": "\"brandsGoogleConsentModeStepShown\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
       "kind": "StringLiteral",
-      "offset": 909,
+      "offset": 1863,
       "length": 18,
       "value": "\"brandsAcceptsAll\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
       "kind": "StringLiteral",
-      "offset": 975,
+      "offset": 1935,
       "length": 26,
       "value": "\"consentTimestampConfigId\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
       "kind": "StringLiteral",
-      "offset": 1042,
+      "offset": 2008,
       "length": 20,
       "value": "\"consentSubmittedAt\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
       "kind": "StringLiteral",
-      "offset": 1102,
+      "offset": 2076,
+      "length": 21,
+      "value": "\"consentLifetimeDays\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
+      "kind": "StringLiteral",
+      "offset": 2175,
+      "length": 11,
+      "value": "\"publisher\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
+      "kind": "StringLiteral",
+      "offset": 2261,
+      "length": 8,
+      "value": "\"brands\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
+      "kind": "StringLiteral",
+      "offset": 2310,
       "length": 18,
       "value": "\"unsyncedConfigId\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
       "kind": "StringLiteral",
-      "offset": 1158,
+      "offset": 2366,
       "length": 16,
       "value": "\"vendorConsents\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
       "kind": "StringLiteral",
-      "offset": 1219,
+      "offset": 2427,
       "length": 24,
       "value": "\"vendorConsentsFlowType\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
       "kind": "IntegerLiteral",
-      "offset": 1797,
+      "offset": 4429,
       "length": 3,
       "value": "190"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
       "kind": "IntegerLiteral",
-      "offset": 1847,
+      "offset": 4482,
       "length": 2,
       "value": "60"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
       "kind": "IntegerLiteral",
-      "offset": 1852,
+      "offset": 4487,
       "length": 2,
       "value": "60"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
       "kind": "IntegerLiteral",
-      "offset": 1857,
+      "offset": 4492,
       "length": 2,
       "value": "24"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
+      "kind": "Array",
+      "offset": 6343,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
+      "kind": "Array",
+      "offset": 6392,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
+      "kind": "Array",
+      "offset": 6442,
+      "length": 2,
+      "value": "[]"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
       "kind": "BooleanLiteral",
-      "offset": 4195,
+      "offset": 10155,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/ConsentsStore.swift",
       "kind": "BooleanLiteral",
-      "offset": 4229,
+      "offset": 10189,
       "length": 5,
       "value": "false"
     },
@@ -10304,23 +12417,30 @@
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/TCFStore.swift",
       "kind": "BooleanLiteral",
-      "offset": 1464,
+      "offset": 1853,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/TCFStore.swift",
       "kind": "BooleanLiteral",
-      "offset": 1999,
+      "offset": 2388,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/UIComponents\/ActionButton.swift",
       "kind": "StringLiteral",
-      "offset": 1489,
+      "offset": 2356,
       "length": 12,
       "value": "\"Accept all\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/UIComponents\/ActionButton.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2521,
+      "length": 5,
+      "value": "false"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/UIComponents\/ArcShape.swift",
@@ -10353,14 +12473,21 @@
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/UIComponents\/CachedAsyncImage.swift",
       "kind": "IntegerLiteral",
-      "offset": 222,
+      "offset": 267,
       "length": 3,
       "value": "150"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/UIComponents\/CachedAsyncImage.swift",
+      "kind": "IntegerLiteral",
+      "offset": 302,
+      "length": 10,
+      "value": "50000000"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/UIComponents\/CachedAsyncImage.swift",
       "kind": "Dictionary",
-      "offset": 314,
+      "offset": 401,
       "length": 3,
       "value": "[]"
     },
@@ -10372,16 +12499,51 @@
       "value": "true"
     },
     {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/UIComponents\/ContinueWithoutConsentLink.swift",
+      "kind": "FloatLiteral",
+      "offset": 1198,
+      "length": 4,
+      "value": "12.0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/UIComponents\/ContinueWithoutConsentLink.swift",
+      "kind": "StringLiteral",
+      "offset": 1248,
+      "length": 26,
+      "value": "\"Continue without consent\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/UIComponents\/ContinueWithoutConsentLink.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1288,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/UIComponents\/ContinueWithoutConsentLink.swift",
+      "kind": "StringLiteral",
+      "offset": 1340,
+      "length": 26,
+      "value": "\"Continue without consent\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/UIComponents\/ContinueWithoutConsentLink.swift",
+      "kind": "BooleanLiteral",
+      "offset": 1380,
+      "length": 4,
+      "value": "true"
+    },
+    {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/UIComponents\/CookieStepCardView.swift",
       "kind": "FloatLiteral",
-      "offset": 3432,
+      "offset": 3868,
       "length": 5,
       "value": "230.0"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/UIComponents\/CookieStepCardView.swift",
       "kind": "FloatLiteral",
-      "offset": 3447,
+      "offset": 3883,
       "length": 5,
       "value": "280.0"
     },
@@ -10519,6 +12681,13 @@
       "value": "true"
     },
     {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/UIComponents\/HeroView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 5268,
+      "length": 1,
+      "value": "0"
+    },
+    {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/UIComponents\/PermissionButton.swift",
       "kind": "BooleanLiteral",
       "offset": 1010,
@@ -10618,17 +12787,38 @@
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/UIComponents\/StickyContainerView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 263,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/UIComponents\/StickyContainerView.swift",
       "kind": "FloatLiteral",
-      "offset": 1458,
+      "offset": 1711,
       "length": 4,
       "value": "12.0"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/UIComponents\/StickyContainerView.swift",
       "kind": "FloatLiteral",
-      "offset": 1549,
+      "offset": 1802,
       "length": 5,
       "value": "140.0"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/ViewModifiers\/IPhoneDuoSymmetricMarginsModifier.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2084,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/ViewModifiers\/IPhoneDuoSymmetricMarginsModifier.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2274,
+      "length": 4,
+      "value": "true"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/ViewModifiers\/OnLoadModifier.swift",
@@ -10990,21 +13180,105 @@
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/build\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AxeptioSDK\/IntermediateBuildFilesPath\/AxeptioSDK.build\/Release-iphoneos\/AxeptioSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 10196,
+      "offset": 10221,
+      "length": 31,
+      "value": "\"purposeIllustration_analytics\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/build\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AxeptioSDK\/IntermediateBuildFilesPath\/AxeptioSDK.build\/Release-iphoneos\/AxeptioSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 10431,
+      "length": 26,
+      "value": "\"purposeIllustration_chat\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/build\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AxeptioSDK\/IntermediateBuildFilesPath\/AxeptioSDK.build\/Release-iphoneos\/AxeptioSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 10641,
+      "length": 29,
+      "value": "\"purposeIllustration_como_v2\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/build\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AxeptioSDK\/IntermediateBuildFilesPath\/AxeptioSDK.build\/Release-iphoneos\/AxeptioSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 10847,
+      "length": 25,
+      "value": "\"purposeIllustration_crm\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/build\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AxeptioSDK\/IntermediateBuildFilesPath\/AxeptioSDK.build\/Release-iphoneos\/AxeptioSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 11053,
+      "length": 27,
+      "value": "\"purposeIllustration_email\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/build\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AxeptioSDK\/IntermediateBuildFilesPath\/AxeptioSDK.build\/Release-iphoneos\/AxeptioSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 11271,
+      "length": 32,
+      "value": "\"purposeIllustration_experience\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/build\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AxeptioSDK\/IntermediateBuildFilesPath\/AxeptioSDK.build\/Release-iphoneos\/AxeptioSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 11492,
+      "length": 31,
+      "value": "\"purposeIllustration_marketing\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/build\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AxeptioSDK\/IntermediateBuildFilesPath\/AxeptioSDK.build\/Release-iphoneos\/AxeptioSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 11714,
+      "length": 32,
+      "value": "\"purposeIllustration_monitoring\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/build\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AxeptioSDK\/IntermediateBuildFilesPath\/AxeptioSDK.build\/Release-iphoneos\/AxeptioSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 11927,
+      "length": 27,
+      "value": "\"purposeIllustration_other\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/build\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AxeptioSDK\/IntermediateBuildFilesPath\/AxeptioSDK.build\/Release-iphoneos\/AxeptioSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 12154,
+      "length": 37,
+      "value": "\"purposeIllustration_social_networks\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/build\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AxeptioSDK\/IntermediateBuildFilesPath\/AxeptioSDK.build\/Release-iphoneos\/AxeptioSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 12385,
+      "length": 34,
+      "value": "\"purposeIllustration_targeted_ads\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/build\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AxeptioSDK\/IntermediateBuildFilesPath\/AxeptioSDK.build\/Release-iphoneos\/AxeptioSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 12604,
+      "length": 29,
+      "value": "\"purposeIllustration_testing\""
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/build\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AxeptioSDK\/IntermediateBuildFilesPath\/AxeptioSDK.build\/Release-iphoneos\/AxeptioSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 12797,
       "length": 18,
       "value": "\"rightChevronIcon\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/build\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AxeptioSDK\/IntermediateBuildFilesPath\/AxeptioSDK.build\/Release-iphoneos\/AxeptioSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 10364,
+      "offset": 12965,
       "length": 11,
       "value": "\"shareIcon\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/build\/DerivedData\/Build\/Intermediates.noindex\/ArchiveIntermediates\/AxeptioSDK\/IntermediateBuildFilesPath\/AxeptioSDK.build\/Release-iphoneos\/AxeptioSDK.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 10543,
+      "offset": 13144,
       "length": 20,
       "value": "\"userExperienceIcon\""
     }

@@ -25,6 +25,9 @@ final class EventLog {
         listener.onGoogleConsentModeUpdate = { [weak self] in
             self?.append("Google consent: \(Self.describe($0))")
         }
+        listener.onGppConsent = { [weak self] in
+            self?.append("GPP consent \($0.type): \($0.gppString) (MSPA \($0.mspaMode), \($0.consentType))")
+        }
     }
 
     static func describe(_ consent: GoogleConsentV2) -> String {

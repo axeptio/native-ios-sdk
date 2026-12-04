@@ -8,12 +8,17 @@ struct ContentView: View {
     @AppStorage("configuration")
     private var configuration: ConfigurationData = .default
 
+    // test: SIM-082 sets it to open a flow while ATT is still unanswered.
+    @AppStorage("skipConsentAutoPresentation")
+    private var skipConsentAutoPresentation = false
+
     @State private var showConfigurationModal = false
     @State private var sdkEntryPoint: RootEntryPointType?
     @State private var eventLog = EventLog()
     @State private var remainingDays: Int?
     @State private var vendorsSummary = ""
     @State private var googleConsentMode = ""
+    @State private var gppString = ""
 
     var body: some View {
         NavigationStack {
@@ -35,7 +40,7 @@ struct ContentView: View {
 
                     await initializeSDK()
 
-                    if await Axeptio.shared.shouldDisplayConsents {
+                    if !skipConsentAutoPresentation, await Axeptio.shared.shouldDisplayConsents {
                         sdkEntryPoint = .cookieAndAttOnly
                     }
                     await refreshConsentValues()
@@ -65,6 +70,7 @@ struct ContentView: View {
                 getCell(for: .openMainFlow)
                 getCell(for: .openCookieFlow)
                 getCell(for: .openPermissionsFlow)
+                getCell(for: .openCookieChoicesOnly)
             } header: {
                 Text("Flows")
             }
@@ -73,6 +79,7 @@ struct ContentView: View {
                 LabeledContent("Days before consent expires", value: remainingDays.map { "\($0) days" } ?? "…")
                 LabeledContent("Vendors", value: vendorsSummary)
                 LabeledContent("Google Consent Mode", value: googleConsentMode)
+                LabeledContent("GPP string", value: gppString)
                 Button("Clear consent data", role: .destructive) {
                     Axeptio.shared.clearConsentData()
                     Task { await refreshConsentValues() }
@@ -115,6 +122,7 @@ struct ContentView: View {
         }
 
         googleConsentMode = await Axeptio.shared.googleConsentMode.map(EventLog.describe) ?? "none"
+        gppString = UserDefaults.standard.string(forKey: "IABGPP_HDR_GppString") ?? "none"
     }
 
     private func initializeSDK() async {
