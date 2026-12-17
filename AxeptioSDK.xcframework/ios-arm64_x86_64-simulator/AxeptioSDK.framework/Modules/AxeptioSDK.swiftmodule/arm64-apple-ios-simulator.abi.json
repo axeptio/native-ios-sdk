@@ -8600,6 +8600,16 @@
       },
       {
         "kind": "Import",
+        "name": "FactoryKit",
+        "printedName": "FactoryKit",
+        "declKind": "Import",
+        "moduleName": "AxeptioSDK",
+        "declAttributes": [
+          "AccessControl"
+        ]
+      },
+      {
+        "kind": "Import",
         "name": "SwiftUI",
         "printedName": "SwiftUI",
         "declKind": "Import",
@@ -10469,6 +10479,13 @@
       "value": "false"
     },
     {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/Brands\/CookieBrandsDetailsSectionModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 400,
+      "length": 4,
+      "value": "true"
+    },
+    {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/Brands\/GoogleConsentModeSection.swift",
       "kind": "StringLiteral",
       "offset": 68,
@@ -10506,84 +10523,84 @@
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/CookieStepCardModel.swift",
       "kind": "StringLiteral",
-      "offset": 978,
+      "offset": 1237,
       "length": 69,
       "value": "\"https:\/\/www.axept.io\/hs-fs\/hubfs\/axeptio-publishers-logo-cookie.png\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/CookieStepCardModel.swift",
       "kind": "StringLiteral",
-      "offset": 1065,
+      "offset": 1324,
       "length": 24,
       "value": "\"Analytics & Statistics\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/CookieStepCardModel.swift",
       "kind": "StringLiteral",
-      "offset": 1112,
+      "offset": 1371,
       "length": 151,
       "value": "\"In order to improve your experience, we need to count and measure events on this website, what pages you view, how long you stay on the content, etc.\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/CookieStepCardModel.swift",
       "kind": "StringLiteral",
-      "offset": 1361,
+      "offset": 1620,
       "length": 69,
       "value": "\"https:\/\/www.axept.io\/hs-fs\/hubfs\/axeptio-publishers-logo-cookie.png\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/CookieStepCardModel.swift",
       "kind": "StringLiteral",
-      "offset": 1448,
+      "offset": 1707,
       "length": 17,
       "value": "\"User experience\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/CookieStepCardModel.swift",
       "kind": "StringLiteral",
-      "offset": 1488,
+      "offset": 1747,
       "length": 90,
       "value": "\"Our mission is to help you have the most delightful experience while browsing our pages.\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/CookieStepCardModel.swift",
       "kind": "StringLiteral",
-      "offset": 1686,
+      "offset": 1945,
       "length": 69,
       "value": "\"https:\/\/www.axept.io\/hs-fs\/hubfs\/axeptio-publishers-logo-cookie.png\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/CookieStepCardModel.swift",
       "kind": "StringLiteral",
-      "offset": 1773,
+      "offset": 2032,
       "length": 28,
       "value": "\"Performance and Monitoring\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/CookieStepCardModel.swift",
       "kind": "StringLiteral",
-      "offset": 1824,
+      "offset": 2083,
       "length": 187,
       "value": "\"Any website can lag or crash. To limit these kinds of incidents, we would like to load third-party scripts that enable us to monitor performances and errors occurring during your visit.\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/CookieStepCardModel.swift",
       "kind": "StringLiteral",
-      "offset": 2115,
+      "offset": 2374,
       "length": 69,
       "value": "\"https:\/\/www.axept.io\/hs-fs\/hubfs\/axeptio-publishers-logo-cookie.png\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/CookieStepCardModel.swift",
       "kind": "StringLiteral",
-      "offset": 2202,
+      "offset": 2461,
       "length": 23,
       "value": "\"Customer Relationship\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/CookieStepCardModel.swift",
       "kind": "StringLiteral",
-      "offset": 2248,
+      "offset": 2507,
       "length": 198,
       "value": "\"CRM are tools used by our team to handle lead qualification and customer relationship management. With the help of these tools, we're able to keep track of our prospects precisely and effectively.\""
     },
@@ -10911,22 +10928,29 @@
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/VendorCategoryModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 640,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/VendorCategoryModel.swift",
       "kind": "StringLiteral",
-      "offset": 613,
+      "offset": 818,
       "length": 14,
       "value": "\"targeted_ads\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/VendorCategoryModel.swift",
       "kind": "StringLiteral",
-      "offset": 752,
+      "offset": 957,
       "length": 17,
       "value": "\"social_networks\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/Cookie\/VendorCategoryModel.swift",
       "kind": "StringLiteral",
-      "offset": 788,
+      "offset": 993,
       "length": 9,
       "value": "\"como_v2\""
     },
@@ -10961,21 +10985,21 @@
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/HeroModel.swift",
       "kind": "StringLiteral",
-      "offset": 1737,
+      "offset": 1885,
       "length": 85,
       "value": "\"https:\/\/miro.medium.com\/v2\/resize:fit:1358\/format:webp\/1*oeqoYJQEuRXnI1jrPIb2pQ.png\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/HeroModel.swift",
       "kind": "StringLiteral",
-      "offset": 1839,
+      "offset": 1987,
       "length": 36,
       "value": "\"Your Tracking Choice, Your Control\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Models\/Domain\/HeroModel.swift",
       "kind": "StringLiteral",
-      "offset": 1898,
+      "offset": 2046,
       "length": 258,
       "value": "\"A pop-in will ask whether you’d like to allow or decline tracking. Your decision will update your previous cookie preferences.\nIf you previously accepted cookies but choose to decline tracking, the related cookies will be deleted to respect your choice.\""
     },
@@ -11248,7 +11272,7 @@
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Modules\/Cookie\/CookieDetails\/Brand\/CookieBrandsDetailsViewModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1479,
+      "offset": 1544,
       "length": 5,
       "value": "false"
     },
@@ -11605,7 +11629,7 @@
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Modules\/Root\/RootView.swift",
       "kind": "Array",
-      "offset": 554,
+      "offset": 623,
       "length": 2,
       "value": "[]"
     },
@@ -12013,7 +12037,7 @@
       "kind": "StringLiteral",
       "offset": 393,
       "length": 7,
-      "value": "\"1.5.0\""
+      "value": "\"1.6.0\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/Stores\/AnalyticsEventQueue.swift",
@@ -12536,14 +12560,14 @@
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/UIComponents\/CookieStepCardView.swift",
       "kind": "FloatLiteral",
-      "offset": 3868,
+      "offset": 3858,
       "length": 5,
       "value": "230.0"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/UIComponents\/CookieStepCardView.swift",
       "kind": "FloatLiteral",
-      "offset": 3883,
+      "offset": 3873,
       "length": 5,
       "value": "280.0"
     },
@@ -12746,21 +12770,21 @@
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/UIComponents\/PolicyButton.swift",
       "kind": "FloatLiteral",
-      "offset": 1845,
+      "offset": 2008,
       "length": 4,
       "value": "12.0"
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/UIComponents\/PolicyButton.swift",
       "kind": "StringLiteral",
-      "offset": 1895,
+      "offset": 2058,
       "length": 24,
       "value": "\"https:\/\/www.google.com\""
     },
     {
       "filePath": "\/Users\/runner\/work\/native-ios-sdk-sources\/native-ios-sdk-sources\/Sources\/AxeptioSDK\/UIComponents\/PolicyButton.swift",
       "kind": "StringLiteral",
-      "offset": 1963,
+      "offset": 2126,
       "length": 24,
       "value": "\"https:\/\/www.google.com\""
     },

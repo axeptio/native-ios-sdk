@@ -60,7 +60,7 @@ You need an Axeptio project set up for mobile in the [Axeptio back-office](https
 | ---------------------- | -------- | ---------------------------------------------------------------------------------------------------------------- |
 | `projectId`            | Yes      | Your Axeptio project identifier, from the back-office.                                                           |
 | `version`              | Yes      | Your app's version, sent with every configuration request.                                                       |
-| `authToken`            | Yes      | Your project's API token, from the back-office, sent as a `Bearer` authorization header.                         |
+| `authToken`            | Yes      | Your project's API token, issued by Axeptio Customer Success: one per app and environment (staging, production). Sent as a `Bearer` authorization header. An empty token fails before any request is sent; a token for another environment is rejected by the API with 401. Both reach `onError` as `.invalidAuthToken`. |
 | `cookiesConfiguration` | Yes      | `.flowType(.brands)` or `.flowType(.publisher)` (IAB TCF), or `.configId(...)`: see [Configuration ID](#configuration-id-optional). |
 | `environment`          | No       | `.production` (default) or `.staging`: see [Environment](#environment-optional).                                 |
 
@@ -88,7 +88,7 @@ Add the package to your `dependencies`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/axeptio/native-ios-sdk.git", from: "1.5.0"),
+    .package(url: "https://github.com/axeptio/native-ios-sdk.git", from: "1.6.0"),
 ],
 ```
 
@@ -375,6 +375,8 @@ The Axeptio user token is a random identifier the SDK generates on first launch 
 The SDK ships a privacy manifest (`PrivacyInfo.xcprivacy`) declaring product-interaction data collected for analytics, not linked to the user and not used for tracking.
 
 ## Migrating from the WebView SDK
+
+This SDK replaces the legacy WebView SDK `AxeptioIOSSDK` ([axeptio-ios-sdk](https://github.com/axeptio/axeptio-ios-sdk)). Its last version, 2.5.2, is LTS; older versions are deprecated. The two are separate products: do not include both in the same app.
 
 | WebView SDK (`AxeptioSDK`) | Native SDK (this repository) |
 | --- | --- |
